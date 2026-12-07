@@ -1,0 +1,49 @@
+"""Chunking strategies (Strategy pattern).
+
+Both classes implement the ChunkingStrategy port. The one in use is chosen
+with CHUNKING_STRATEGY in .env. Changing it is one of the two replacements
+measured in RQ3.
+"""
+from __future__ import annotations
+
+from app.domain.ports import ChunkingStrategy
+
+
+class RecursiveChunking(ChunkingStrategy):
+    """Splits on paragraphs, then lines, then sentences, then words, so that
+    chunks keep whole sentences where possible. Uses LangChain's splitter."""
+
+    name = "recursive"
+
+    def __init__(self, chunk_size: int = 800, chunk_overlap: int = 120):
+        from langchain_text_splitters import RecursiveCharacterTextSplitter
+
+        self._splitter = RecursiveCharacterTextSplitter(
+            chunk_size=chunk_size,
+            chunk_overlap=chunk_overlap,
+            separators=["\n\n", "\n", ". ", " ", ""],
+        )
+
+    def split(self, text: str) -> list[str]:
+        return self._splitter.split_text(text)
+
+
+class FixedSizeChunking(ChunkingStrategy):
+    """Cuts the text every chunk_size characters, with an overlap.
+    Simple baseline with no external library."""
+
+    name = "fixed"
+
+    def __init__(self, chunk_size: int = 800, chunk_overlap: int = 120):
+        if chunk_overlap >= chunk_size:
+            raise ValueError("chunk_overlap must be smaller than chunk_size")
+        self.chunk_size = chunk_size
+        self.chunk_overlap = chunk_overlap
+
+    def split(self, text: str) -> list[str]:
+        text = " ".join(text.split())
+        if not text:
+            return []
+        step = self.chunk_size - self.chunk_overlap
+        return [text[i : i + self.chunk_size] for i in range(0, len(text), step)
+                if text[i : i + self.chunk_size].strip()]

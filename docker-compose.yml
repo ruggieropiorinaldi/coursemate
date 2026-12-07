@@ -1,0 +1,83 @@
+# CourseMate: the whole system starts with
+#   docker compose up -d --build
+# With an NVIDIA GPU:
+#   docker compose -f docker-compose.yml -f docker-compose.gpu.yml up -d --build
+
+services:
+  frontend:
+    build: ./frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+  backend:
+    build: ./backend
+    env_file: .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - uploads:/data/uploads
+      - ./evaluation:/evaluation
+    depends_on:
+      postgres:
+        condition: service_healthy
+      chroma:
+        condition: service_started
+      ollama:
+        condition: service_started
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-coursemate}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-coursemate}
+      POSTGRES_DB: ${POSTGRES_DB:-coursemate}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-coursemate}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+  chroma:
+    # Built from the official Python package (see chroma/Dockerfile).
+    # Alternative: image: chromadb/chroma:0.6.3
+    build: ./chroma
+    environment:
+      IS_PERSISTENT: "TRUE"
+      ANONYMIZED_TELEMETRY: "FALSE"
+    volumes:
+      - chromadata:/chroma/chroma
+    restart: unless-stopped
+
+  ollama:
+    image: ollama/ollama:latest
+    volumes:
+      - ollamadata:/root/.ollama
+    restart: unless-stopped
+
+  # Downloads the models once (they stay in the ollamadata volume), then exits.
+  ollama-init:
+    image: ollama/ollama:latest
+    environment:
+      OLLAMA_HOST: ollama:11434
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - >
+        sleep 5 &&
+        ollama pull ${OLLAMA_LLM_MODEL:-llama3.2:3b} &&
+        ollama pull ${OLLAMA_EMBEDDING_MODEL:-nomic-embed-text}
+    depends_on:
+      - ollama
+    restart: "no"
+
+volumes:
+  uploads:
+  pgdata:
+  chromadata:
+  ollamadata:

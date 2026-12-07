@@ -1,0 +1,4 @@
+id,question,expected_answer,in_material,source
+1,What is a Docker image?,A read-only template with everything needed to create a container,yes,Introduction_to_Docker.pdf p.3
+2,Which command stops a running container?,docker stop <container_id>,yes,Introduction_to_Docker.pdf p.16
+3,Who won the 2022 football World Cup?,(not in the material: the system should refuse),no,-

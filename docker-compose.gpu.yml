@@ -1,0 +1,11 @@
+# Optional: lets Ollama use an NVIDIA GPU.
+# Needs Docker Desktop with the WSL 2 backend and an up-to-date NVIDIA driver.
+services:
+  ollama:
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
