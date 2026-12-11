@@ -3,8 +3,6 @@
 Same ports as the Ollama adapters: switching from one to the other only
 needs LLM_PROVIDER=openai (and EMBEDDING_PROVIDER=openai) in .env.
 """
-from __future__ import annotations
-
 import httpx
 
 from app.domain.ports import EmbeddingProvider, LLMProvider

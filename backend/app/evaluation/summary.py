@@ -8,8 +8,6 @@ Expected labels (written by hand):
     supported : yes | no                        (RQ2, rag and no_rag rows)
 Results are given as counts with a 95% Wilson confidence interval.
 """
-from __future__ import annotations
-
 import csv
 import math
 import sys
@@ -32,7 +30,7 @@ def fmt(k: int, n: int) -> str:
     return f"{k}/{n} ({pct:.0f}%, 95% CI {100*lo:.0f}-{100*hi:.0f}%)"
 
 
-def main(path: str) -> None:
+def main(path: str):
     with open(path, newline="", encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
     rag = [r for r in rows if r["mode"] == "rag"]

@@ -1,7 +1,5 @@
 """Fake adapters for the tests. They implement the same ports as the real
 adapters, so the services can be tested without Ollama, OpenAI or Chroma."""
-from __future__ import annotations
-
 import hashlib
 import re
 

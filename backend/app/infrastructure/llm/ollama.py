@@ -3,8 +3,6 @@
 Adapter pattern: they turn the Ollama HTTP API into the LLMProvider and
 EmbeddingProvider ports of the domain.
 """
-from __future__ import annotations
-
 import httpx
 
 from app.domain.ports import EmbeddingProvider, LLMProvider

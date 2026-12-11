@@ -5,8 +5,6 @@ infrastructure layer provides adapters that implement them.
 LLMProvider, EmbeddingProvider and ChunkingStrategy are also the Strategy
 interfaces: the concrete strategy is chosen at configuration time.
 """
-from __future__ import annotations
-
 from abc import ABC, abstractmethod
 
 from .entities import (
@@ -44,13 +42,13 @@ class EmbeddingProvider(ABC):
 
 class VectorStore(ABC):
     @abstractmethod
-    def add(self, chunks: list[Chunk], vectors: list[list[float]]) -> None: ...
+    def add(self, chunks: list[Chunk], vectors: list[list[float]]): ...
 
     @abstractmethod
     def search(self, course_id: int, vector: list[float], k: int) -> list[RetrievedChunk]: ...
 
     @abstractmethod
-    def delete_document(self, document_id: int) -> None: ...
+    def delete_document(self, document_id: int): ...
 
 
 class ChunkingStrategy(ABC):
@@ -109,10 +107,10 @@ class DocumentRepository(ABC):
         pages: int | None = None,
         chunks: int | None = None,
         error: str | None = None,
-    ) -> None: ...
+    ): ...
 
     @abstractmethod
-    def delete(self, document_id: int) -> None: ...
+    def delete(self, document_id: int): ...
 
 
 class InteractionRepository(ABC):
@@ -123,7 +121,7 @@ class InteractionRepository(ABC):
     def get(self, interaction_id: int) -> Interaction | None: ...
 
     @abstractmethod
-    def set_feedback(self, interaction_id: int, useful: bool) -> None: ...
+    def set_feedback(self, interaction_id: int, useful: bool): ...
 
     @abstractmethod
     def list_by_course(self, course_id: int) -> list[Interaction]: ...

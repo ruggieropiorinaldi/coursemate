@@ -1,47 +1,47 @@
-"""FastAPI dependencies (Dependency Injection with Depends)."""
-from __future__ import annotations
+"""FastAPI dependencies (Dependency Injection with Depends).
 
-from fastapi import Depends, HTTPException, Request, status
+A router writes, for example:
+    rag: RAGService = Depends(get_rag_service)
+and FastAPI calls get_rag_service() on each request and passes the result.
+"""
+from fastapi import Depends, HTTPException, Request
 from fastapi.security import OAuth2PasswordBearer
 
-from app.api.container import Container
-from app.application.auth_service import AuthError, AuthService
-from app.application.course_service import CourseService
-from app.application.ingestion_service import IngestionService
-from app.application.rag_service import RAGService
 from app.domain.entities import Role, User
 
-oauth2 = OAuth2PasswordBearer(tokenUrl="/api/auth/login")
+# Reads the token from the "Authorization: Bearer <token>" header of the request.
+read_token = OAuth2PasswordBearer(tokenUrl="/api/auth/login")
 
 
-def get_container(request: Request) -> Container:
-    return request.app.state.container
+# ---- Services: taken from the Container created in main.py -------------------
+def get_auth_service(request: Request):
+    return request.app.state.container.auth_service
 
 
-def get_auth_service(c: Container = Depends(get_container)) -> AuthService:
-    return c.auth_service
+def get_course_service(request: Request):
+    return request.app.state.container.course_service
 
 
-def get_course_service(c: Container = Depends(get_container)) -> CourseService:
-    return c.course_service
+def get_rag_service(request: Request):
+    return request.app.state.container.rag_service
 
 
-def get_rag_service(c: Container = Depends(get_container)) -> RAGService:
-    return c.rag_service
+def get_ingestion_service(request: Request):
+    return request.app.state.container.ingestion_service
 
 
-def get_ingestion_service(c: Container = Depends(get_container)) -> IngestionService:
-    return c.ingestion_service
-
-
-def current_user(token: str = Depends(oauth2), auth: AuthService = Depends(get_auth_service)) -> User:
-    try:
-        return auth.user_from_token(token)
-    except AuthError as exc:
-        raise HTTPException(status.HTTP_401_UNAUTHORIZED, str(exc)) from exc
+# ---- Who is calling? ----------------------------------------------------------
+def current_user(request: Request, token: str = Depends(read_token)) -> User:
+    """Any logged-in user. Answers 401 if the token is missing or not valid."""
+    auth = request.app.state.container.auth_service
+    user = auth.user_from_token(token)
+    if user is None:
+        raise HTTPException(401, "Invalid or expired token")
+    return user
 
 
 def current_teacher(user: User = Depends(current_user)) -> User:
+    """Only teachers. Answers 403 to students."""
     if user.role != Role.TEACHER:
-        raise HTTPException(status.HTTP_403_FORBIDDEN, "Only teachers can do this")
+        raise HTTPException(403, "Only teachers can do this")
     return user

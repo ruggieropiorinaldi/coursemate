@@ -4,8 +4,6 @@ Both classes implement the ChunkingStrategy port. The one in use is chosen
 with CHUNKING_STRATEGY in .env. Changing it is one of the two replacements
 measured in RQ3.
 """
-from __future__ import annotations
-
 from app.domain.ports import ChunkingStrategy
 
 
@@ -41,9 +39,10 @@ class FixedSizeChunking(ChunkingStrategy):
         self.chunk_overlap = chunk_overlap
 
     def split(self, text: str) -> list[str]:
-        text = " ".join(text.split())
-        if not text:
-            return []
-        step = self.chunk_size - self.chunk_overlap
-        return [text[i : i + self.chunk_size] for i in range(0, len(text), step)
-                if text[i : i + self.chunk_size].strip()]
+        text = " ".join(text.split())  # one line, single spaces
+        pieces = []
+        start = 0
+        while start < len(text):
+            pieces.append(text[start:start + self.chunk_size])
+            start += self.chunk_size - self.chunk_overlap  # the next piece overlaps a bit
+        return pieces

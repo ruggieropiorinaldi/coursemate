@@ -6,8 +6,6 @@ and publishes the status changes (Observer). Subclasses can change single
 steps without changing the order. Each step takes the output of the previous
 one, which is the pipe-and-filter idea.
 """
-from __future__ import annotations
-
 import logging
 from abc import ABC, abstractmethod
 
@@ -19,11 +17,11 @@ log = logging.getLogger(__name__)
 
 
 class IngestionPipeline(ABC):
-    def __init__(self, publisher: DocumentStatusPublisher) -> None:
+    def __init__(self, publisher: DocumentStatusPublisher):
         self.publisher = publisher
 
     # ---- the template method -------------------------------------------------
-    def run(self, document: Document) -> None:
+    def run(self, document: Document):
         assert document.id is not None
         self.publisher.publish(DocumentStatusChanged(document.id, DocumentStatus.INDEXING))
         try:
@@ -56,7 +54,7 @@ class IngestionPipeline(ABC):
     def embed(self, chunks: list[Chunk]) -> list[list[float]]: ...
 
     @abstractmethod
-    def store(self, chunks: list[Chunk], vectors: list[list[float]]) -> None: ...
+    def store(self, chunks: list[Chunk], vectors: list[list[float]]): ...
 
 
 class PdfIngestionPipeline(IngestionPipeline):
@@ -72,7 +70,7 @@ class PdfIngestionPipeline(IngestionPipeline):
         embeddings: EmbeddingProvider,
         vector_store: VectorStore,
         batch_size: int = 32,
-    ) -> None:
+    ):
         super().__init__(publisher)
         self.loader = loader
         self.chunking = chunking
@@ -93,7 +91,7 @@ class PdfIngestionPipeline(IngestionPipeline):
                     Chunk(
                         id=f"d{document.id}-p{page.number}-c{i}",
                         course_id=document.course_id,
-                        document_id=document.id,  # type: ignore[arg-type]
+                        document_id=document.id,
                         filename=document.filename,
                         page=page.number,
                         text=piece.strip(),
@@ -108,5 +106,5 @@ class PdfIngestionPipeline(IngestionPipeline):
             vectors.extend(self.embeddings.embed([c.text for c in batch]))
         return vectors
 
-    def store(self, chunks: list[Chunk], vectors: list[list[float]]) -> None:
+    def store(self, chunks: list[Chunk], vectors: list[list[float]]):
         self.vector_store.add(chunks, vectors)

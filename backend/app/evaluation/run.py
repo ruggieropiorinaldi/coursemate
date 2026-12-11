@@ -10,8 +10,6 @@ For each question it asks the system in two setups, with the same LLM:
 The columns "label" and "supported" are left empty: they are filled in by
 hand following evaluation/LABELING_RULES.md.
 """
-from __future__ import annotations
-
 import argparse
 import csv
 import os
@@ -28,7 +26,7 @@ FIELDS = [
 ]
 
 
-def main() -> None:
+def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--course-id", type=int, required=True)
     parser.add_argument("--testset", default="/evaluation/testset.csv")
@@ -54,7 +52,7 @@ def main() -> None:
         writer.writeheader()
         for q in questions:
             for run in range(1, args.runs + 1):
-                a = c.rag_service.ask(args.course_id, evaluator.id, q["question"])  # type: ignore[arg-type]
+                a = c.rag_service.ask(args.course_id, evaluator.id, q["question"])
                 writer.writerow({
                     "id": q["id"], "question": q["question"], "in_material": q.get("in_material", ""),
                     "mode": "rag", "run": run, "answer": a.text,

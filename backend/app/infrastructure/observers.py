@@ -1,6 +1,4 @@
 """Concrete observers of document status changes (Observer pattern)."""
-from __future__ import annotations
-
 import logging
 
 from app.domain.events import DocumentStatusChanged, DocumentStatusObserver
@@ -16,7 +14,7 @@ class DatabaseStatusObserver(DocumentStatusObserver):
     def __init__(self, documents: DocumentRepository):
         self.documents = documents
 
-    def on_status_changed(self, event: DocumentStatusChanged) -> None:
+    def on_status_changed(self, event: DocumentStatusChanged):
         self.documents.update_status(
             event.document_id, event.status, pages=event.pages, chunks=event.chunks,
             error=event.error,
@@ -26,7 +24,7 @@ class DatabaseStatusObserver(DocumentStatusObserver):
 class LoggingStatusObserver(DocumentStatusObserver):
     """Writes each status change to the log (simple monitoring)."""
 
-    def on_status_changed(self, event: DocumentStatusChanged) -> None:
+    def on_status_changed(self, event: DocumentStatusChanged):
         extra = f" error={event.error}" if event.error else ""
         if event.chunks is not None:
             extra += f" pages={event.pages} chunks={event.chunks}"

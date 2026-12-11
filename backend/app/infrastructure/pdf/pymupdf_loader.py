@@ -1,7 +1,5 @@
 """PDF loader adapter based on PyMuPDF. Reads the text page by page so that
 each chunk keeps its page number for the citations."""
-from __future__ import annotations
-
 from app.domain.entities import Page
 from app.domain.ports import DocumentLoader
 

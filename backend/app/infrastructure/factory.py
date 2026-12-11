@@ -5,8 +5,6 @@ the concrete adapters. To add a new provider (for example another LLM),
 write a new adapter class and add one branch here: the rest of the code
 does not change.
 """
-from __future__ import annotations
-
 from app.config import Settings
 from app.domain.ports import ChunkingStrategy, EmbeddingProvider, LLMProvider, VectorStore
 

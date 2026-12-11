@@ -3,8 +3,6 @@
 Plain Python objects with no reference to FastAPI, SQLAlchemy, Ollama or Chroma.
 The other layers convert their own data to and from these classes.
 """
-from __future__ import annotations
-
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from enum import Enum

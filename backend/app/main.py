@@ -1,6 +1,4 @@
 """FastAPI application: creates the container and registers the routers."""
-from __future__ import annotations
-
 import logging
 
 from fastapi import FastAPI

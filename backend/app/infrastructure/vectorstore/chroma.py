@@ -4,9 +4,8 @@ ChromaVectorStore: adapter for the ChromaDB server (default).
 InMemoryVectorStore: simple adapter with no server, useful for tests and
 for trying the system without ChromaDB.
 """
-from __future__ import annotations
-
 import math
+import time
 
 from app.domain.entities import Chunk, RetrievedChunk
 from app.domain.ports import VectorStore
@@ -14,18 +13,27 @@ from app.domain.ports import VectorStore
 
 class ChromaVectorStore(VectorStore):
     def __init__(self, host: str, port: int, collection: str):
-        import chromadb  # imported here so tests do not need a Chroma server
+        import chromadb  # imported here, so the tests do not need ChromaDB
         from chromadb.config import Settings as ChromaSettings
 
-        self.client = chromadb.HttpClient(
-            host=host, port=port, settings=ChromaSettings(anonymized_telemetry=False)
-        )
-        # cosine distance: similarity = 1 - distance
-        self.collection = self.client.get_or_create_collection(
-            name=collection, metadata={"hnsw:space": "cosine"}
-        )
+        # When Docker starts everything together, ChromaDB may need a few seconds
+        # to be ready: try to connect for up to 30 seconds before giving up.
+        for attempt in range(30):
+            try:
+                self.client = chromadb.HttpClient(
+                    host=host, port=port, settings=ChromaSettings(anonymized_telemetry=False)
+                )
+                # "cosine" distance: later, similarity = 1 - distance
+                self.collection = self.client.get_or_create_collection(
+                    name=collection, metadata={"hnsw:space": "cosine"}
+                )
+                return
+            except Exception:
+                if attempt == 29:
+                    raise
+                time.sleep(1)
 
-    def add(self, chunks: list[Chunk], vectors: list[list[float]]) -> None:
+    def add(self, chunks: list[Chunk], vectors: list[list[float]]):
         if not chunks:
             return
         self.collection.upsert(
@@ -65,15 +73,15 @@ class ChromaVectorStore(VectorStore):
             out.append(RetrievedChunk(chunk=chunk, score=max(0.0, 1.0 - float(dist))))
         return out
 
-    def delete_document(self, document_id: int) -> None:
+    def delete_document(self, document_id: int):
         self.collection.delete(where={"document_id": document_id})
 
 
 class InMemoryVectorStore(VectorStore):
-    def __init__(self) -> None:
+    def __init__(self):
         self._items: list[tuple[Chunk, list[float]]] = []
 
-    def add(self, chunks: list[Chunk], vectors: list[list[float]]) -> None:
+    def add(self, chunks: list[Chunk], vectors: list[list[float]]):
         ids = {c.id for c in chunks}
         self._items = [(c, v) for c, v in self._items if c.id not in ids]
         self._items.extend(zip(chunks, vectors))
@@ -86,7 +94,7 @@ class InMemoryVectorStore(VectorStore):
         ]
         return sorted(scored, key=lambda r: r.score, reverse=True)[:k]
 
-    def delete_document(self, document_id: int) -> None:
+    def delete_document(self, document_id: int):
         self._items = [(c, v) for c, v in self._items if c.document_id != document_id]
 
 

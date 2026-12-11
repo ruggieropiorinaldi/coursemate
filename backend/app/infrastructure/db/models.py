@@ -1,6 +1,4 @@
 """SQLAlchemy tables. Only the repositories use these classes."""
-from __future__ import annotations
-
 from datetime import datetime
 
 from app.domain.entities import utc_now

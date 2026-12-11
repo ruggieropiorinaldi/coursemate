@@ -1,6 +1,4 @@
 """Use cases for courses, feedback and teacher statistics."""
-from __future__ import annotations
-
 from dataclasses import dataclass
 from statistics import median
 
@@ -28,7 +26,7 @@ class CourseStats:
 
 
 class CourseService:
-    def __init__(self, courses: CourseRepository, interactions: InteractionRepository) -> None:
+    def __init__(self, courses: CourseRepository, interactions: InteractionRepository):
         self.courses = courses
         self.interactions = interactions
 
@@ -36,7 +34,7 @@ class CourseService:
         if teacher.role != Role.TEACHER:
             raise PermissionDenied("Only teachers can create courses")
         return self.courses.add(
-            Course(id=None, name=name.strip(), description=description.strip(), teacher_id=teacher.id)  # type: ignore[arg-type]
+            Course(id=None, name=name.strip(), description=description.strip(), teacher_id=teacher.id)
         )
 
     def list_all(self) -> list[Course]:
@@ -55,7 +53,7 @@ class CourseService:
             raise PermissionDenied("Only the teacher of this course can do this")
         return course
 
-    def give_feedback(self, user: User, interaction_id: int, useful: bool) -> None:
+    def give_feedback(self, user: User, interaction_id: int, useful: bool):
         interaction = self.interactions.get(interaction_id)
         if interaction is None:
             raise NotFound("Answer not found")

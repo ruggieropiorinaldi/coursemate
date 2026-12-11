@@ -4,8 +4,6 @@ The upload is saved with status UPLOADED and the method returns at once.
 Indexing runs later as a background task (see api/routers/documents.py),
 so a slow indexing never blocks the chat.
 """
-from __future__ import annotations
-
 import os
 import uuid
 
@@ -21,7 +19,7 @@ class IngestionService:
         pipeline: IngestionPipeline,
         vector_store: VectorStore,
         upload_dir: str,
-    ) -> None:
+    ):
         self.documents = documents
         self.pipeline = pipeline
         self.vector_store = vector_store
@@ -37,7 +35,7 @@ class IngestionService:
             Document(id=None, course_id=course_id, filename=safe_name, path=path)
         )
 
-    def index(self, document_id: int) -> None:
+    def index(self, document_id: int):
         """Run the pipeline. Called in the background."""
         document = self.documents.get(document_id)
         if document is None:
@@ -52,7 +50,7 @@ class IngestionService:
         self.documents.update_status(document_id, DocumentStatus.UPLOADED, error=None)
         return self.documents.get(document_id)
 
-    def delete(self, document_id: int) -> None:
+    def delete(self, document_id: int):
         document = self.documents.get(document_id)
         if document is None:
             return
