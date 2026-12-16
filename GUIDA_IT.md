@@ -102,7 +102,7 @@ Il backend segue esattamente il documento di design: quattro livelli, ports and 
 ### Dove sono i pattern
 
 **Strategy** — `domain/ports.py` (`LLMProvider`, `EmbeddingProvider`, `ChunkingStrategy`)
-e `infrastructure/chunking/strategies.py` (`RecursiveChunking`, `FixedSizeChunking`).
+e `infrastructure/chunking/strategies.py` (`RecursiveChunking`, `FixedSizeChunking`, `PageChunking`).
 Il servizio usa "una strategia" senza sapere quale: si sceglie nel `.env`.
 
 **Adapter** — `infrastructure/llm/ollama.py`, `infrastructure/llm/openai.py`,

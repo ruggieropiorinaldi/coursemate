@@ -46,3 +46,14 @@ class FixedSizeChunking(ChunkingStrategy):
             pieces.append(text[start:start + self.chunk_size])
             start += self.chunk_size - self.chunk_overlap  # the next piece overlaps a bit
         return pieces
+
+
+class PageChunking(ChunkingStrategy):
+    """Keeps each PDF page as one chunk. Useful for slides, where one page
+    usually contains one short, complete idea."""
+
+    name = "page"
+
+    def split(self, text: str) -> list[str]:
+        text = " ".join(text.split())  # one line, single spaces
+        return [text] if text else []

@@ -1,0 +1,1155 @@
+id,question,in_material,mode,run,answer,answered_from_material,citations,latency_ms,label,supported
+1,What is Git?,yes,rag,1,"Git is a distributed, open-source Version Control System (VCS) designed to manage file history in projects of all sizes, as stated in [1] (Introduction_to_Git.pdf, page 5).",True,Introduction_to_Git.pdf p.5; Introduction_to_Git.pdf p.30; Introduction_to_Git.pdf p.13; Introduction_to_Git.pdf p.11,12595,,
+1,What is Git?,yes,no_rag,1,"Git is a version control system that helps you track changes, collaborate with others, and manage different versions of your code. It's a way to keep a record of all the changes you make to your code, so you can easily revert back to a previous version if needed.",,,3431,,
+1,What is Git?,yes,rag,2,"Git is a distributed, open-source Version Control System (VCS) designed to manage file history in projects of all sizes, as stated in [1] (Introduction_to_Git.pdf, page 5).",True,Introduction_to_Git.pdf p.5; Introduction_to_Git.pdf p.30; Introduction_to_Git.pdf p.13; Introduction_to_Git.pdf p.11,2363,,
+1,What is Git?,yes,no_rag,2,"Git is a version control system that helps you track changes in your code, collaborate with others, and manage different versions of your project. It's a way to keep a record of all the changes you make to your code, so you can easily revert back to a previous version if needed.",,,3011,,
+1,What is Git?,yes,rag,3,"Git is a distributed, open-source Version Control System (VCS) designed to manage file history in projects of all sizes, as stated in [1] (Introduction_to_Git.pdf, page 5).",True,Introduction_to_Git.pdf p.5; Introduction_to_Git.pdf p.30; Introduction_to_Git.pdf p.13; Introduction_to_Git.pdf p.11,2325,,
+1,What is Git?,yes,no_rag,3,"Git is a version control system that helps you track changes in your code, collaborate with others, and manage different versions of your project. It's a way to keep a record of all the changes you make to your code, so you can easily revert back to a previous version if needed.",,,3276,,
+2,What structure do Git commits form?,yes,rag,1,"According to [4], Git commits form a Directed Acyclic Graph (DAG), where each commit points to the previous ones, and there are no cycles.",True,Introduction_to_Git.pdf p.15; Introduction_to_Git.pdf p.16; Introduction_to_Git.pdf p.17; Introduction_to_Git.pdf p.5,6818,,
+2,What structure do Git commits form?,yes,no_rag,1,"Git commits form a linear structure, with each commit building upon the previous one, forming a chain of commits. This chain is often referred to as a commit graph or a commit history.",,,2403,,
+2,What structure do Git commits form?,yes,rag,2,"According to [4], Git commits form a Directed Acyclic Graph (DAG), where each commit points to the previous ones, and there are no cycles.",True,Introduction_to_Git.pdf p.15; Introduction_to_Git.pdf p.16; Introduction_to_Git.pdf p.17; Introduction_to_Git.pdf p.5,1857,,
+2,What structure do Git commits form?,yes,no_rag,2,"Git commits form a linear structure, with each commit building upon the previous one, forming a chain of commits. This chain is often referred to as a commit graph or a commit history.",,,1996,,
+2,What structure do Git commits form?,yes,rag,3,"According to [4], Git commits form a Directed Acyclic Graph (DAG), where each commit points to the previous ones, and there are no cycles.",True,Introduction_to_Git.pdf p.15; Introduction_to_Git.pdf p.16; Introduction_to_Git.pdf p.17; Introduction_to_Git.pdf p.5,1895,,
+2,What structure do Git commits form?,yes,no_rag,3,"Git commits form a linear structure, with each commit building upon the previous one, forming a chain of commits. This chain is often referred to as a commit graph or a commit history.",,,2102,,
+3,What are the possible states of a file in Git?,yes,rag,1,"According to [1], the possible states of a file in Git are:
+
+• Untracked: the file exists in the folder but not in the repository;
+• Staged: the changes on the file have been added to the staging area and are ready to commit;
+• Committed: changes have been recorded in the repository history (new node in the DAG);
+• Modified: the file is committed but has changes that have not yet been traced.",True,Introduction_to_Git.pdf p.6; Introduction_to_Git.pdf p.13; Introduction_to_Git.pdf p.11; Introduction_to_Git.pdf p.14,9980,,
+3,What are the possible states of a file in Git?,yes,no_rag,1,"In Git, a file can be in one of the following states:
+
+1. Untracked: The file is not being tracked by Git.
+2. Unmodified: The file has not been modified since the last commit.
+3. Modified: The file has been modified since the last commit.
+4. Added: The file has been staged for the next commit.
+5. Staged: The file is ready to be committed.
+6. Committed: The file has been successfully committed.
+7. Deleted: The file has been deleted from the repository.
+8. Renamed: The file has been renamed in the repository.
+
+These states can be checked using the `git status` command.",,,7886,,
+3,What are the possible states of a file in Git?,yes,rag,2,"According to [1], the possible states of a file in Git are:
+
+• Untracked: the file exists in the folder but not in the repository;
+• Staged: the changes on the file have been added to the staging area and are ready to commit;
+• Committed: changes have been recorded in the repository history (new node in the DAG);
+• Modified: the file is committed but has changes that have not yet been traced.",True,Introduction_to_Git.pdf p.6; Introduction_to_Git.pdf p.13; Introduction_to_Git.pdf p.11; Introduction_to_Git.pdf p.14,5453,,
+3,What are the possible states of a file in Git?,yes,no_rag,2,"In Git, a file can be in one of the following states:
+
+1. Untracked: The file is not being tracked by Git.
+2. Unmodified: The file has not been modified since the last commit.
+3. Modified: The file has been modified since the last commit.
+4. Added: The file has been staged for the next commit.
+5. Staged: The file is ready to be committed.
+6. Conflicted: The file has changes from both the current commit and the previous commit.
+7. Renamed: The file has been renamed since the last commit.
+8. Deleted: The file has been deleted since the last commit.
+9. Copied: The file has been copied from another file since the last commit.",,,8023,,
+3,What are the possible states of a file in Git?,yes,rag,3,"According to [1], the possible states of a file in Git are:
+
+• Untracked: the file exists in the folder but not in the repository;
+• Staged: the changes on the file have been added to the staging area and are ready to commit;
+• Committed: changes have been recorded in the repository history (new node in the DAG);
+• Modified: the file is committed but has changes that have not yet been traced.",True,Introduction_to_Git.pdf p.6; Introduction_to_Git.pdf p.13; Introduction_to_Git.pdf p.11; Introduction_to_Git.pdf p.14,5042,,
+3,What are the possible states of a file in Git?,yes,no_rag,3,"In Git, a file can be in one of the following states:
+
+1. Untracked: The file is not being tracked by Git.
+2. Unmodified: The file has not been modified since the last commit.
+3. Modified: The file has been modified since the last commit.
+4. Added: The file has been staged for the next commit.
+5. Staged: The file is ready to be committed.
+6. Conflicted: The file has changes from both the current commit and the previous commit.
+7. Renamed: The file has been renamed since the last commit.
+8. Deleted: The file has been deleted since the last commit.
+9. Copied: The file has been copied from another file since the last commit.",,,7903,,
+4,How do you set the user name and email in Git for the current user?,yes,rag,1,"According to [1], to set the user name and email in Git for the current user, you can use the following commands:
+
+`git config --global user.name <name>`
+`git config --global user.email <email>`
+
+These commands will set the user name and email for the current user, and the `--global` flag indicates that the configuration is valid for the current user.",True,Introduction_to_Git.pdf p.7; Introduction_to_Git.pdf p.13; Introduction_to_Git.pdf p.12; Introduction_to_Git.pdf p.14,9273,,
+4,How do you set the user name and email in Git for the current user?,yes,no_rag,1,"To set the username and email in Git for the current user, you can use the following commands:
+
+1. `git config --global user.name ""Your Name""`
+2. `git config --global user.email ""your.email@example.com""`
+
+Replace ""Your Name"" and ""your.email@example.com"" with your actual name and email address.
+
+The `--global` flag sets the configuration for all repositories on your system. If you want to set the configuration only for the current repository, you can omit the `--global` flag.
+
+For example:
+```bash
+git config user.name ""Your Name""
+git config user.email ""your.email@example.com""
+```
+This will set the configuration only for the current repository.",,,8706,,
+4,How do you set the user name and email in Git for the current user?,yes,rag,2,"To set the user name and email in Git for the current user, you can use the following command:
+
+`git config --global user.name <name>`
+`git config --global user.email <email>`
+
+Where `<name>` and `<email>` are the desired values for the user name and email, respectively.",True,Introduction_to_Git.pdf p.7; Introduction_to_Git.pdf p.13; Introduction_to_Git.pdf p.12; Introduction_to_Git.pdf p.14,3592,,
+4,How do you set the user name and email in Git for the current user?,yes,no_rag,2,"To set the username and email in Git for the current user, you can use the following commands:
+
+1. `git config --global user.name ""Your Name""`
+2. `git config --global user.email ""your.email@example.com""`
+
+Replace ""Your Name"" and ""your.email@example.com"" with your actual name and email address.
+
+The `--global` flag sets the configuration for all repositories on your system. If you want to set the configuration only for the current repository, you can omit the `--global` flag.
+
+For example:
+```bash
+git config user.name ""Your Name""
+git config user.email ""your.email@example.com""
+```
+This will set the username and email only for the current repository.",,,7820,,
+4,How do you set the user name and email in Git for the current user?,yes,rag,3,"To set the user name and email in Git for the current user, you can use the following command:
+
+`git config --global user.name <name>`
+`git config --global user.email <email>`
+
+Where `<name>` and `<email>` are the desired values for the user name and email, respectively.",True,Introduction_to_Git.pdf p.7; Introduction_to_Git.pdf p.13; Introduction_to_Git.pdf p.12; Introduction_to_Git.pdf p.14,3514,,
+4,How do you set the user name and email in Git for the current user?,yes,no_rag,3,"To set the username and email in Git for the current user, you can use the following commands:
+
+1. `git config --global user.name ""Your Name""`
+2. `git config --global user.email ""your.email@example.com""`
+
+Replace ""Your Name"" and ""your.email@example.com"" with your actual name and email address.
+
+The `--global` flag sets the configuration for all repositories on your system. If you want to set the configuration only for the current repository, you can omit the `--global` flag.
+
+For example:
+```bash
+git config user.name ""Your Name""
+git config user.email ""your.email@example.com""
+```
+This will set the username and email only for the current repository.",,,7663,,
+5,What does git init create?,yes,rag,1,"According to [1], git init creates a local repository within the working directory, creating a hidden .git folder, which contains the repository's history, branches, and configurations.",True,Introduction_to_Git.pdf p.8; Introduction_to_Git.pdf p.5; Introduction_to_Git.pdf p.10; Introduction_to_Git.pdf p.9,6733,,
+5,What does git init create?,yes,no_rag,1,"When you run `git init`, it creates a new, empty Git repository in the current directory.",,,1673,,
+5,What does git init create?,yes,rag,2,"According to [1], git init creates a local repository within the working directory, creating a hidden .git folder, which contains the repository's history, branches, and configurations.",True,Introduction_to_Git.pdf p.8; Introduction_to_Git.pdf p.5; Introduction_to_Git.pdf p.10; Introduction_to_Git.pdf p.9,2045,,
+5,What does git init create?,yes,no_rag,2,"When you run `git init`, it creates a new, empty Git repository in the current directory.",,,1092,,
+5,What does git init create?,yes,rag,3,"According to [1], git init creates a local repository within the working directory, creating a hidden .git folder, which contains the repository's history, branches, and configurations.",True,Introduction_to_Git.pdf p.8; Introduction_to_Git.pdf p.5; Introduction_to_Git.pdf p.10; Introduction_to_Git.pdf p.9,2020,,
+5,What does git init create?,yes,no_rag,3,"When you run `git init`, it creates a new, empty Git repository in the current directory.",,,1089,,
+6,Which command shows the current branch and which files are modified or staged?,yes,rag,1,"The command that shows the current branch and which files are modified or staged is:
+
+[2] [2] [3] [4]
+
+All passages [2], [3] and [4] say the same thing: ""You get information such as the current branch you are working on, files that have been modified but not yet added, staged files ready for commit, any untracked files.""",True,Introduction_to_Git.pdf p.6; Introduction_to_Git.pdf p.13; Introduction_to_Git.pdf p.11; Introduction_to_Git.pdf p.14,5187,,
+6,Which command shows the current branch and which files are modified or staged?,yes,no_rag,1,The command you are looking for is `git status`.,,,941,,
+6,Which command shows the current branch and which files are modified or staged?,yes,rag,2,"The command that shows the current branch and which files are modified or staged is:
+
+[2] [2] [3] [4]
+
+All of these passages say the same thing: ""To view the status of the files you can use the following command: git status. You get information such as the current branch you are working on, files that have been modified but not yet added, staged files ready for commit, any untracked files.""",True,Introduction_to_Git.pdf p.6; Introduction_to_Git.pdf p.13; Introduction_to_Git.pdf p.11; Introduction_to_Git.pdf p.14,5992,,
+6,Which command shows the current branch and which files are modified or staged?,yes,no_rag,2,The command you are looking for is `git status`.,,,670,,
+6,Which command shows the current branch and which files are modified or staged?,yes,rag,3,"The command that shows the current branch and which files are modified or staged is:
+
+[2] [2] [3] [4]
+
+All of these passages say the same thing: ""To view the status of the files you can use the following command: git status. You get information such as the current branch you are working on, files that have been modified but not yet added, staged files ready for commit, any untracked files.""",True,Introduction_to_Git.pdf p.6; Introduction_to_Git.pdf p.13; Introduction_to_Git.pdf p.11; Introduction_to_Git.pdf p.14,5079,,
+6,Which command shows the current branch and which files are modified or staged?,yes,no_rag,3,The command you are looking for is `git status`.,,,659,,
+7,What is the difference between git commit -m and git commit -am?,yes,rag,1,"According to [1] and [2], the difference between `git commit -m` and `git commit -am` is that the latter also adds the already tracked files to the commit, whereas the former only commits the changes described in the commit message.",True,Introduction_to_Git.pdf p.16; Introduction_to_Git.pdf p.15; Introduction_to_Git.pdf p.24; Introduction_to_Git.pdf p.5,8670,,
+7,What is the difference between git commit -m and git commit -am?,yes,no_rag,1,"The main difference between `git commit -m` and `git commit -am` is the way they handle commit messages.
+
+`git commit -m` allows you to specify a commit message on the command line, but it will not automatically add any staged changes to the commit.
+
+`git commit -am` allows you to specify a commit message on the command line, and it will automatically add any staged changes to the commit.",,,5269,,
+7,What is the difference between git commit -m and git commit -am?,yes,rag,2,"According to [1] and [2], the difference between `git commit -m` and `git commit -am` is that the latter also adds the already tracked files to the commit, whereas the former only commits the changes described in the commit message.",True,Introduction_to_Git.pdf p.16; Introduction_to_Git.pdf p.15; Introduction_to_Git.pdf p.24; Introduction_to_Git.pdf p.5,3388,,
+7,What is the difference between git commit -m and git commit -am?,yes,no_rag,2,"The main difference between `git commit -m` and `git commit -am` is the way they handle commit messages.
+
+`git commit -m` allows you to specify a commit message on the command line, but it will not automatically add any staged changes to the commit.
+
+`git commit -am` allows you to specify a commit message on the command line, and it will automatically add any staged changes to the commit.",,,4590,,
+7,What is the difference between git commit -m and git commit -am?,yes,rag,3,"According to [1] and [2], the difference between `git commit -m` and `git commit -am` is that the latter also adds the already tracked files to the commit, whereas the former only commits the changes described in the commit message.",True,Introduction_to_Git.pdf p.16; Introduction_to_Git.pdf p.15; Introduction_to_Git.pdf p.24; Introduction_to_Git.pdf p.5,3502,,
+7,What is the difference between git commit -m and git commit -am?,yes,no_rag,3,"The main difference between `git commit -m` and `git commit -am` is the way they handle commit messages.
+
+`git commit -m` allows you to specify a commit message on the command line, but it will not automatically add any staged changes to the commit.
+
+`git commit -am` allows you to specify a commit message on the command line, and it will automatically add any staged changes to the commit.",,,4453,,
+8,What makes a good commit according to the course?,yes,rag,1,"According to the course, a good commit should be:
+
+* Short
+* Clear
+* Specific
+* Saying what changes were made
+* When necessary, saying why (according to [1])
+
+Additionally, a good commit description should be concise enough to be understood immediately without opening all the files, making reviews faster and reducing merge conflicts.",True,Introduction_to_Git.pdf p.17; Introduction_to_Git.pdf p.33; Introduction_to_Git.pdf p.29; Introduction_to_Git.pdf p.15,8728,,
+8,What makes a good commit according to the course?,yes,no_rag,1,"According to the course, a good commit should be:
+
+1. Brief: A single commit should describe a single change or fix.
+2. Descriptive: The commit message should clearly describe the changes made.
+3. Concise: The commit message should be short and to the point, ideally under 50 characters.
+4. Relevant: The commit message should be relevant to the changes made.
+
+Example of a good commit message: ""Fixed bug in login functionality""",,,5449,,
+8,What makes a good commit according to the course?,yes,rag,2,"According to the course, a good commit should be:
+
+* Short
+* Clear
+* Specific
+* Describes the changes made
+* Optionally, explains why the changes were made
+
+This is stated in [1] on page 17 of the Introduction_to_Git.pdf.",True,Introduction_to_Git.pdf p.17; Introduction_to_Git.pdf p.33; Introduction_to_Git.pdf p.29; Introduction_to_Git.pdf p.15,3213,,
+8,What makes a good commit according to the course?,yes,no_rag,2,"According to the course, a good commit should be:
+
+1. Brief: A single commit should describe a single change or fix.
+2. Descriptive: The commit message should clearly describe the changes made.
+3. Concise: The commit message should be short and to the point, ideally under 50 characters.
+4. Relevant: The commit message should be relevant to the changes made.
+
+Example of a good commit message: ""Fixed bug in login functionality""",,,5042,,
+8,What makes a good commit according to the course?,yes,rag,3,"According to the course, a good commit should be:
+
+* Short
+* Clear
+* Specific
+* Describes the changes made
+* Optionally, explains why the changes were made
+
+This is stated in [1] on page 17 of the Introduction_to_Git.pdf.",True,Introduction_to_Git.pdf p.17; Introduction_to_Git.pdf p.33; Introduction_to_Git.pdf p.29; Introduction_to_Git.pdf p.15,3611,,
+8,What makes a good commit according to the course?,yes,no_rag,3,"According to the course, a good commit should be:
+
+1. Brief: A single commit should describe a single change or fix.
+2. Descriptive: The commit message should clearly describe the changes made.
+3. Concise: The commit message should be short and to the point, ideally under 50 characters.
+4. Relevant: The commit message should be relevant to the changes made.
+
+Example of a good commit message: ""Fixed bug in login functionality""",,,4899,,
+9,How do you remove a file from the staging area?,yes,rag,1,"According to the course passages, you can remove a file from the staging area using the following commands:
+
+* git restore --staged <file>
+* git restore <file>
+
+Both commands achieve the same result, which is to remove a file from the staging area.",True,Introduction_to_Git.pdf p.20; Introduction_to_Git.pdf p.18; Introduction_to_Git.pdf p.19; Introduction_to_Git.pdf p.21,7625,,
+9,How do you remove a file from the staging area?,yes,no_rag,1,"To remove a file from the staging area in Git, you can use the command `git rm --cached <file_name>`. This will remove the file from the staging area, but not from your working directory. Alternatively, you can use `git rm <file_name>` to remove the file from both the staging area and your working directory.",,,4166,,
+9,How do you remove a file from the staging area?,yes,rag,2,"According to the course passages, you can remove a file from the staging area using the following commands:
+
+* `git restore --staged <file>` (page 20)
+* `git restore <file>` (pages 20, 21)
+
+Both commands achieve the same result, which is to remove a file from the staging area.",True,Introduction_to_Git.pdf p.20; Introduction_to_Git.pdf p.18; Introduction_to_Git.pdf p.19; Introduction_to_Git.pdf p.21,3992,,
+9,How do you remove a file from the staging area?,yes,no_rag,2,"To remove a file from the staging area in Git, you can use the command `git rm --cached <file_name>`. This will remove the file from the staging area, but not from your working directory. Alternatively, you can use `git rm <file_name>` to remove the file from both the staging area and your working directory.",,,3515,,
+9,How do you remove a file from the staging area?,yes,rag,3,"According to the course passages, you can remove a file from the staging area using the following commands:
+
+* `git restore --staged <file>` (page 20)
+* `git restore <file>` (pages 20, 21)
+
+Both commands achieve the same result, which is to remove a file from the staging area.",True,Introduction_to_Git.pdf p.20; Introduction_to_Git.pdf p.18; Introduction_to_Git.pdf p.19; Introduction_to_Git.pdf p.21,3953,,
+9,How do you remove a file from the staging area?,yes,no_rag,3,"To remove a file from the staging area in Git, you can use the command `git rm --cached <file_name>`. This will remove the file from the staging area, but not from your working directory. Alternatively, you can use `git rm <file_name>` to remove the file from both the staging area and your working directory.",,,3535,,
+10,What is HEAD in Git?,yes,rag,1,"According to the course passages, HEAD is a pointer that indicates your current position in history in Git. It is usually a symbolic reference to the active branch (pointing to the last commit).",True,Introduction_to_Git.pdf p.22; Introduction_to_Git.pdf p.23; Introduction_to_Git.pdf p.5; Introduction_to_Git.pdf p.27,7889,,
+10,What is HEAD in Git?,yes,no_rag,1,"In Git, HEAD refers to the current commit that you are on. It's like a pointer to the most recent version of your code. Think of it as the ""current branch"" or the ""top commit"" of your repository.",,,2667,,
+10,What is HEAD in Git?,yes,rag,2,"According to the course passages, HEAD is a pointer that indicates your current position in history in Git. It is usually a symbolic reference to the active branch (pointing to the last commit).",True,Introduction_to_Git.pdf p.22; Introduction_to_Git.pdf p.23; Introduction_to_Git.pdf p.5; Introduction_to_Git.pdf p.27,2131,,
+10,What is HEAD in Git?,yes,no_rag,2,"In Git, HEAD refers to the current commit that you are on. It's like a pointer to the most recent version of your code. Think of it as the ""current branch"" or ""current commit"".",,,2485,,
+10,What is HEAD in Git?,yes,rag,3,"According to the course passages, HEAD is a pointer that indicates your current position in history in Git. It is usually a symbolic reference to the active branch (pointing to the last commit).",True,Introduction_to_Git.pdf p.22; Introduction_to_Git.pdf p.23; Introduction_to_Git.pdf p.5; Introduction_to_Git.pdf p.27,2181,,
+10,What is HEAD in Git?,yes,no_rag,3,"In Git, HEAD refers to the current commit that you are on. It's like a pointer to the most recent version of your code. Think of it as the ""current branch"" or ""current commit"".",,,2179,,
+11,What does git reset --soft HEAD~1 do?,yes,rag,1,"According to the course passages, [1] and [2] both describe the same options for the `git reset` command. Specifically, it states that to remove the commit while keeping the file in the staging area, the command is `git reset --soft HEAD~1`.",True,Introduction_to_Git.pdf p.24; Introduction_to_Git.pdf p.25; Introduction_to_Git.pdf p.22; Introduction_to_Git.pdf p.23,8774,,
+11,What does git reset --soft HEAD~1 do?,yes,no_rag,1,"`git reset --soft HEAD~1` moves the HEAD pointer to the previous commit, but instead of discarding the changes, it leaves them staged. This means the changes are still present in the repository, but the HEAD pointer has been moved.",,,2903,,
+11,What does git reset --soft HEAD~1 do?,yes,rag,2,"According to the course passages, [1] and [2] both describe the same options for using `git reset`. Specifically, it states that to remove the commit while keeping the file in the staging area, the command is `git reset --soft HEAD~1`.",True,Introduction_to_Git.pdf p.24; Introduction_to_Git.pdf p.25; Introduction_to_Git.pdf p.22; Introduction_to_Git.pdf p.23,3056,,
+11,What does git reset --soft HEAD~1 do?,yes,no_rag,2,"`git reset --soft HEAD~1` will move the HEAD pointer to the previous commit, but instead of discarding the changes, it will leave them staged. This means the changes are still present in the repository, but the HEAD pointer has been moved to the previous commit.",,,3196,,
+11,What does git reset --soft HEAD~1 do?,yes,rag,3,"According to the course passages, [1] and [2] both describe the same options for using `git reset`. Specifically, it states that to remove the commit while keeping the file in the staging area, the command is `git reset --soft HEAD~1`.",True,Introduction_to_Git.pdf p.24; Introduction_to_Git.pdf p.25; Introduction_to_Git.pdf p.22; Introduction_to_Git.pdf p.23,3029,,
+11,What does git reset --soft HEAD~1 do?,yes,no_rag,3,"`git reset --soft HEAD~1` will move the HEAD pointer to the previous commit, but instead of discarding the changes, it will leave them staged. This means the changes are still present in the repository, but the HEAD pointer has been moved to the previous commit.",,,2988,,
+12,What is the difference between git pull and git fetch?,yes,rag,1,"According to [2], the difference between git pull and git fetch is that git pull performs merging, whereas git fetch does not. In other words, git pull = git fetch + git merge.",True,Introduction_to_Git.pdf p.37; Introduction_to_Git.pdf p.36; Introduction_to_Git.pdf p.5; Introduction_to_Git.pdf p.13,7272,,
+12,What is the difference between git pull and git fetch?,yes,no_rag,1,"`git fetch` retrieves the latest data from a remote repository, but it doesn't update your local repository. On the other hand, `git pull` combines `git fetch` with `git merge`, which updates your local repository with the latest changes from the remote repository. In short, `git fetch` gets the data, while `git pull` applies it.",,,4409,,
+12,What is the difference between git pull and git fetch?,yes,rag,2,"According to [2], the difference between git pull and git fetch is that git pull performs merging, whereas git fetch does not. In other words, git pull = git fetch + git merge.",True,Introduction_to_Git.pdf p.37; Introduction_to_Git.pdf p.36; Introduction_to_Git.pdf p.5; Introduction_to_Git.pdf p.13,2667,,
+12,What is the difference between git pull and git fetch?,yes,no_rag,2,"`git fetch` retrieves the latest data from a remote repository, but it doesn't update your local repository. On the other hand, `git pull` combines `git fetch` with `git merge`, which updates your local repository with the latest data from the remote repository. In short, `git fetch` gets the data, while `git pull` applies it to your local repository.",,,4128,,
+12,What is the difference between git pull and git fetch?,yes,rag,3,"According to [2], the difference between git pull and git fetch is that git pull performs merging, whereas git fetch does not. In other words, git pull = git fetch + git merge.",True,Introduction_to_Git.pdf p.37; Introduction_to_Git.pdf p.36; Introduction_to_Git.pdf p.5; Introduction_to_Git.pdf p.13,2371,,
+12,What is the difference between git pull and git fetch?,yes,no_rag,3,"`git fetch` retrieves the latest data from a remote repository, but it doesn't update your local repository. On the other hand, `git pull` combines `git fetch` with `git merge`, which updates your local repository with the latest data from the remote repository. In short, `git fetch` gets the data, while `git pull` applies it to your local repository.",,,4419,,
+13,What does the -u flag do in git push -u origin main?,yes,rag,1,"According to [2], the -u flag links the local main branch to the remote branch and becomes the reference for when pushes and pulls are performed.",True,Introduction_to_Git.pdf p.36; Introduction_to_Git.pdf p.34; Introduction_to_Git.pdf p.5; Introduction_to_Git.pdf p.10,7894,,
+13,What does the -u flag do in git push -u origin main?,yes,no_rag,1,"The `-u` flag in `git push -u origin main` sets the upstream tracking information for the remote branch. It creates a new tracking relationship between the local branch (`main`) and the remote branch (`origin/main`). This means that any changes you make to the local branch will be reflected in the remote branch, and vice versa.",,,3940,,
+13,What does the -u flag do in git push -u origin main?,yes,rag,2,"According to [2], the -u flag links the local main branch to the remote branch and becomes the reference for when pushes and pulls are performed.",True,Introduction_to_Git.pdf p.36; Introduction_to_Git.pdf p.34; Introduction_to_Git.pdf p.5; Introduction_to_Git.pdf p.10,1747,,
+13,What does the -u flag do in git push -u origin main?,yes,no_rag,2,"The `-u` flag in `git push -u origin main` sets the upstream tracking information for the remote branch. It creates a new tracking relationship between the local branch (`main`) and the remote branch (`origin/main`). This means that any changes you make to the local branch will be reflected in the remote branch, and vice versa.",,,4044,,
+13,What does the -u flag do in git push -u origin main?,yes,rag,3,"According to [2], the -u flag links the local main branch to the remote branch and becomes the reference for when pushes and pulls are performed.",True,Introduction_to_Git.pdf p.36; Introduction_to_Git.pdf p.34; Introduction_to_Git.pdf p.5; Introduction_to_Git.pdf p.10,1919,,
+13,What does the -u flag do in git push -u origin main?,yes,no_rag,3,"The `-u` flag in `git push -u origin main` sets the upstream tracking information for the remote branch. It creates a new tracking relationship between the local branch (`main`) and the remote branch (`origin/main`). This means that any changes you make to the local branch will be reflected in the remote branch, and vice versa.",,,3644,,
+14,What is the .gitignore file for?,yes,rag,1,"According to [1], the .gitignore file contains a list of files and folders that are not tracked by Git.",True,Introduction_to_Git.pdf p.38; Introduction_to_Git.pdf p.5; Introduction_to_Git.pdf p.13; Introduction_to_Git.pdf p.12,6540,,
+14,What is the .gitignore file for?,yes,no_rag,1,"The .gitignore file is used to specify files and directories that Git should ignore, meaning they won't be tracked or included in version control. This helps keep your repository organized and prevents unnecessary files from being committed.",,,2524,,
+14,What is the .gitignore file for?,yes,rag,2,"According to [1], the .gitignore file contains a list of files and folders that are not tracked by Git.",True,Introduction_to_Git.pdf p.38; Introduction_to_Git.pdf p.5; Introduction_to_Git.pdf p.13; Introduction_to_Git.pdf p.12,1402,,
+14,What is the .gitignore file for?,yes,no_rag,2,"The .gitignore file is used to specify files and directories that Git should ignore, meaning they won't be tracked or included in version control. This helps keep your repository organized and prevents unnecessary files from being committed.",,,2632,,
+14,What is the .gitignore file for?,yes,rag,3,"According to [1], the .gitignore file contains a list of files and folders that are not tracked by Git.",True,Introduction_to_Git.pdf p.38; Introduction_to_Git.pdf p.5; Introduction_to_Git.pdf p.13; Introduction_to_Git.pdf p.12,1768,,
+14,What is the .gitignore file for?,yes,no_rag,3,"The .gitignore file is used to specify files and directories that Git should ignore, meaning they won't be tracked or included in version control. This helps keep your repository organized and prevents unnecessary files from being committed.",,,2317,,
+15,What is Docker?,yes,rag,1,"According to [1], Docker is an open-source platform that allows you to package, deploy, and run applications within isolated environments called containers.",True,Introduction_to_Docker.pdf p.2; Introduction_to_Docker.pdf p.5; Introduction_to_Docker.pdf p.4; Introduction_to_Docker.pdf p.6,8124,,
+15,What is Docker?,yes,no_rag,1,"Docker is a containerization platform that allows developers to package, ship, and run applications in containers. Containers provide a lightweight and portable way to deploy applications, with their own isolated environment, including the operating system, libraries, and applications. This enables faster and more reliable deployment of applications, as well as improved security and reduced resource usage.",,,3984,,
+15,What is Docker?,yes,rag,2,"According to [1], Docker is an open-source platform that allows you to package, deploy, and run applications within isolated environments called containers.",True,Introduction_to_Docker.pdf p.2; Introduction_to_Docker.pdf p.5; Introduction_to_Docker.pdf p.4; Introduction_to_Docker.pdf p.6,1629,,
+15,What is Docker?,yes,no_rag,2,"Docker is a containerization platform that allows developers to package, ship, and run applications in containers. Containers provide a lightweight and portable way to deploy applications, with their own isolated environment, including the operating system, libraries, and applications. This enables faster and more reliable deployment of applications, as well as improved security and reduced resource usage.",,,3817,,
+15,What is Docker?,yes,rag,3,"According to [1], Docker is an open-source platform that allows you to package, deploy, and run applications within isolated environments called containers.",True,Introduction_to_Docker.pdf p.2; Introduction_to_Docker.pdf p.5; Introduction_to_Docker.pdf p.4; Introduction_to_Docker.pdf p.6,1746,,
+15,What is Docker?,yes,no_rag,3,"Docker is a containerization platform that allows developers to package, ship, and run applications in containers. Containers provide a lightweight and portable way to deploy applications, with their own isolated environment, including the operating system, libraries, and applications. This enables faster and more reliable deployment of applications, as well as improved security and reduced resource usage.",,,3483,,
+16,What is a Docker image?,yes,rag,1,"According to [1], a Docker image is a template from which containers are created, containing everything needed to run an application in a consistent and repeatable way, such as scripts, configurations, dependencies, environment variables, and commands to be executed at runtime.",True,Introduction_to_Docker.pdf p.3; Introduction_to_Docker.pdf p.9; Introduction_to_Docker.pdf p.8; Introduction_to_Docker.pdf p.5,8935,,
+16,What is a Docker image?,yes,no_rag,1,"A Docker image is a read-only template that contains the code, libraries, and dependencies required to run a specific application or service. It's a snapshot of a container's state at a particular point in time, including the operating system, applications, and configuration. Docker images are used to create containers, which can be run independently on a host system.",,,3904,,
+16,What is a Docker image?,yes,rag,2,"According to [1], a Docker image is a template from which containers are created, containing everything needed to run an application in a consistent and repeatable way, such as scripts, configurations, dependencies, environment variables, and commands to be executed at runtime.",True,Introduction_to_Docker.pdf p.3; Introduction_to_Docker.pdf p.9; Introduction_to_Docker.pdf p.8; Introduction_to_Docker.pdf p.5,3248,,
+16,What is a Docker image?,yes,no_rag,2,"A Docker image is a read-only template that contains the code, libraries, and dependencies required to run a specific application or service. It's essentially a snapshot of a container's state at a particular point in time, including the operating system, applications, and configuration. Docker images are used to create containers, which can be run independently on a host system.",,,3651,,
+16,What is a Docker image?,yes,rag,3,"According to [1], a Docker image is a template from which containers are created, containing everything needed to run an application in a consistent and repeatable way, such as scripts, configurations, dependencies, environment variables, and commands to be executed at runtime.",True,Introduction_to_Docker.pdf p.3; Introduction_to_Docker.pdf p.9; Introduction_to_Docker.pdf p.8; Introduction_to_Docker.pdf p.5,2855,,
+16,What is a Docker image?,yes,no_rag,3,"A Docker image is a read-only template that contains the code, libraries, and dependencies required to run a specific application or service. It's essentially a snapshot of a container's state at a particular point in time, including the operating system, applications, and configuration. Docker images are used to create containers, which can be run independently on a host system.",,,3920,,
+17,What is a Docker container?,yes,rag,1,"According to [1], a container is an ""executable instance of a Docker image"".",True,Introduction_to_Docker.pdf p.4; Introduction_to_Docker.pdf p.2; Introduction_to_Docker.pdf p.5; Introduction_to_Docker.pdf p.20,8032,,
+17,What is a Docker container?,yes,no_rag,1,"A Docker container is a lightweight and isolated environment for running applications, including operating system, libraries, and applications. It provides a portable and self-contained package that includes everything needed to run an application, allowing for consistent and reliable deployment across different environments.",,,2784,,
+17,What is a Docker container?,yes,rag,2,"According to [1], a container is an ""executable instance of a Docker image"". This means that a container is a running instance of an image, which contains everything needed to run an application in isolation from the rest of the system.",True,Introduction_to_Docker.pdf p.4; Introduction_to_Docker.pdf p.2; Introduction_to_Docker.pdf p.5; Introduction_to_Docker.pdf p.20,2661,,
+17,What is a Docker container?,yes,no_rag,2,"A Docker container is a lightweight and isolated environment for running applications, including operating system, libraries, and applications. It provides a portable and self-contained package that includes everything needed to run an application, allowing for consistent and reliable deployment across different environments.",,,2551,,
+17,What is a Docker container?,yes,rag,3,"According to [1], a container is an ""executable instance of a Docker image"". This means that a container is a running instance of an image, which contains everything needed to run an application in isolation from the rest of the system.",True,Introduction_to_Docker.pdf p.4; Introduction_to_Docker.pdf p.2; Introduction_to_Docker.pdf p.5; Introduction_to_Docker.pdf p.20,3096,,
+17,What is a Docker container?,yes,no_rag,3,"A Docker container is a lightweight and isolated environment for running applications, including operating system, libraries, and applications. It provides a portable and self-contained package that includes everything needed to run an application, allowing for consistent and reliable deployment across different environments.",,,2544,,
+18,What happens to the data of a container when it is removed and how can it be kept?,yes,rag,1,"According to [2], when a container is stopped or removed, the changes made during execution are lost. To prevent data loss, Docker allows you to use volumes, which create a link between the host and container filesystems, allowing information to persist. To keep the data, you can mount local filesystem directories in the container or use Docker volumes.",True,Introduction_to_Docker.pdf p.4; Introduction_to_Docker.pdf p.17; Introduction_to_Docker.pdf p.10; Introduction_to_Docker.pdf p.16,7984,,
+18,What happens to the data of a container when it is removed and how can it be kept?,yes,no_rag,1,"When a container is removed from a dataset, the data associated with that container is typically removed from the dataset as well. This is because the container is no longer a part of the data, and there's no need to keep it.
+
+However, if you want to keep the data associated with the container, you can consider the following options:
+
+1. Store the data in a separate file or database, linked to the container ID.
+2. Use a data structure that allows you to keep track of the data even after the container is removed, such as a graph or a network.
+3. Use a data storage system that supports soft deletes or archival, where the data is still accessible but marked as inactive or archived.
+
+It's essential to consider the specific requirements of your project and the data storage system you're using to determine the best approach for keeping the data associated with a removed container.",,,9834,,
+18,What happens to the data of a container when it is removed and how can it be kept?,yes,rag,2,"According to [2], when a container is stopped or removed, the changes made during execution are lost. To prevent data loss, Docker allows you to use volumes, which create a link between the host and container filesystems, allowing information to persist. To keep the data, you can mount local filesystem directories in the container or use Docker volumes.",True,Introduction_to_Docker.pdf p.4; Introduction_to_Docker.pdf p.17; Introduction_to_Docker.pdf p.10; Introduction_to_Docker.pdf p.16,3917,,
+18,What happens to the data of a container when it is removed and how can it be kept?,yes,no_rag,2,"When a container is removed from a dataset, the data associated with that container is typically removed from the dataset as well. This is because the container is no longer a part of the data, and there's no need to keep its associated data.
+
+However, if you want to keep the data associated with the removed container, you can consider the following options:
+
+1. Store the data in a separate file or database, linked to the removed container's ID.
+2. Use a data backup or versioning system to keep a copy of the data before it was removed.
+3. Use a data warehousing or ETL (Extract, Transform, Load) process to keep a historical record of the data.
+
+It's essential to consider the specific requirements and constraints of your project when deciding how to handle removed data.",,,8578,,
+18,What happens to the data of a container when it is removed and how can it be kept?,yes,rag,3,"According to [2], when a container is stopped or removed, the changes made during execution are lost. To prevent data loss, Docker allows you to use volumes, which create a link between the host and container filesystems, allowing information to persist. To keep the data, you can mount local filesystem directories in the container or use Docker volumes.",True,Introduction_to_Docker.pdf p.4; Introduction_to_Docker.pdf p.17; Introduction_to_Docker.pdf p.10; Introduction_to_Docker.pdf p.16,3878,,
+18,What happens to the data of a container when it is removed and how can it be kept?,yes,no_rag,3,"When a container is removed from a dataset, the data associated with that container is typically removed from the dataset as well. This is because the container is no longer a part of the data, and there's no need to keep its associated data.
+
+However, if you want to keep the data associated with the removed container, you can consider the following options:
+
+1. Store the data in a separate file or database, linked to the removed container's ID.
+2. Use a data backup or versioning system to keep a copy of the data before it was removed.
+3. Use a data warehousing or ETL (Extract, Transform, Load) process to keep a historical record of the data.
+
+It's essential to consider the specific requirements and constraints of your project when deciding how to handle removed data.",,,8516,,
+19,What are the three parts of the Docker architecture?,yes,rag,1,"According to [1], the three parts of the Docker architecture are:
+
+1. Client
+2. Docker_Host (the local server that runs the Docker daemon)
+3. Registry (a service that stores and distributes Docker images)",True,Introduction_to_Docker.pdf p.5; Introduction_to_Docker.pdf p.2; Introduction_to_Docker.pdf p.6; Introduction_to_Docker.pdf p.1,8164,,
+19,What are the three parts of the Docker architecture?,yes,no_rag,1,"The three main parts of the Docker architecture are:
+
+1. **Client**: The Docker client is the application that interacts with the Docker daemon. It's responsible for sending commands and receiving output.
+
+2. **Docker Daemon**: The Docker daemon is the core component of Docker that manages the containers. It's responsible for creating, starting, stopping, and managing containers.
+
+3. **Registry**: The Docker registry is a centralized location that stores and manages Docker images. It allows you to store and retrieve images from a central location, making it easier to share and manage images across different systems.",,,6808,,
+19,What are the three parts of the Docker architecture?,yes,rag,2,"According to [1], the three parts of the Docker architecture are:
+
+1. Client
+2. Docker_Host
+3. Registry",True,Introduction_to_Docker.pdf p.5; Introduction_to_Docker.pdf p.2; Introduction_to_Docker.pdf p.6; Introduction_to_Docker.pdf p.1,1677,,
+19,What are the three parts of the Docker architecture?,yes,no_rag,2,"The three main parts of the Docker architecture are:
+
+1. **Client**: The Docker client is the application that interacts with the Docker daemon. It's responsible for sending commands and receiving output.
+
+2. **Docker Daemon**: The Docker daemon is the core component of Docker that manages the containers. It's responsible for creating, starting, stopping, and managing containers.
+
+3. **API Server**: The API server is a web-based interface that provides a RESTful API for interacting with the Docker daemon. It allows users to create, manage, and inspect containers using standard HTTP requests.",,,6281,,
+19,What are the three parts of the Docker architecture?,yes,rag,3,"According to [1], the three parts of the Docker architecture are:
+
+1. Client
+2. Docker_Host
+3. Registry",True,Introduction_to_Docker.pdf p.5; Introduction_to_Docker.pdf p.2; Introduction_to_Docker.pdf p.6; Introduction_to_Docker.pdf p.1,1733,,
+19,What are the three parts of the Docker architecture?,yes,no_rag,3,"The three main parts of the Docker architecture are:
+
+1. **Client**: The Docker client is the application that interacts with the Docker daemon. It's responsible for sending commands and receiving output.
+
+2. **Docker Daemon**: The Docker daemon is the core component of Docker that manages the containers. It's responsible for creating, starting, stopping, and managing containers.
+
+3. **API Server**: The API server is a web-based interface that provides a RESTful API for interacting with the Docker daemon. It allows users to create, manage, and inspect containers using standard HTTP requests.",,,5841,,
+20,What is the difference between CMD and ENTRYPOINT in a Dockerfile?,yes,rag,1,"According to [1] (page 7), CMD and ENTRYPOINT are both used to define commands in a Dockerfile, but they serve different purposes.
+
+CMD (Command) defines the default command that is executed when the container starts. It is used to specify the default command to run when the container is launched.
+
+ENTRYPOINT (Entry Point) defines the main process of the container. It is used when you want the container to behave like a specific executable.
+
+In other words, CMD is used to specify the default command to run, while ENTRYPOINT is used to specify the main process of the container.",True,Introduction_to_Docker.pdf p.7; Introduction_to_Docker.pdf p.2; Introduction_to_Docker.pdf p.6; Introduction_to_Docker.pdf p.5,14266,,
+20,What is the difference between CMD and ENTRYPOINT in a Dockerfile?,yes,no_rag,1,"In a Dockerfile, `CMD` and `ENTRYPOINT` are both used to specify the default command to run when a container is started. However, there is a key difference between them:
+
+* `CMD`: Specifies the default command to run when a container is started. If the command is not specified in the Dockerfile, the default value is inherited from the `CMD` instruction in the parent image. If the command is specified, it will be run when the container is started, but the container will not exit until the command is manually stopped.
+* `ENTRYPOINT`: Specifies the default command to run when a container is started, and also specifies what happens when the command is executed. If the command is not specified in the Dockerfile, the default value is `/bin/sh -c`. If the command is specified, it will be run when the container is started, and the container will exit when the command is executed.
+
+In summary, `CMD` only specifies the command to run, while `ENTRYPOINT` specifies both the command to run and what happens when the command is executed.",,,11873,,
+20,What is the difference between CMD and ENTRYPOINT in a Dockerfile?,yes,rag,2,"According to [1] (page 7), CMD and ENTRYPOINT are both used to define commands in a Dockerfile, but they serve different purposes.
+
+CMD (Command) defines the default command that is executed when the container starts. It is used to specify the default command to run when the container is launched.
+
+ENTRYPOINT (Entry Point) defines the main process of the container. It is used when you want the container to behave like a specific executable.
+
+In other words, CMD is used to specify the default command to run, while ENTRYPOINT is used to specify the main process of the container.",True,Introduction_to_Docker.pdf p.7; Introduction_to_Docker.pdf p.2; Introduction_to_Docker.pdf p.6; Introduction_to_Docker.pdf p.5,7231,,
+20,What is the difference between CMD and ENTRYPOINT in a Dockerfile?,yes,no_rag,2,"In a Dockerfile, `CMD` and `ENTRYPOINT` are both used to specify the default command to run when a container is started. However, there is a key difference between them:
+
+* `CMD`: Specifies the default command to run when a container is started. If the command is not specified in the Dockerfile, the default value is an empty string, which means the container will not run anything by default. If you want to specify a default command, you need to use `CMD` with a command, e.g. `CMD [""echo"", ""Hello World""]`.
+* `ENTRYPOINT`: Specifies the command to run when a container is started. If the command is not specified in the Dockerfile, the default value is the command specified in the `ENTRYPOINT` instruction. If you want to specify a default command, you need to use `ENTRYPOINT` with a command, e.g. `ENTRYPOINT [""echo"", ""Hello World""]`. However, `ENTRYPOINT` overrides the default command specified in `CMD`.
+
+In summary, if you want to specify a default command that will be overridden by the `ENTRYPOINT` instruction, use `CMD`. If you want to specify a default command that will be used if no command is specified in the Dockerfile, use `ENTRYPOINT`.",,,14321,,
+20,What is the difference between CMD and ENTRYPOINT in a Dockerfile?,yes,rag,3,"According to [1] (page 7), CMD and ENTRYPOINT are both used to define commands in a Dockerfile, but they serve different purposes.
+
+CMD (Command) defines the default command that is executed when the container starts. It is used to specify the default command to run when the container is launched.
+
+ENTRYPOINT (Entry Point) defines the main process of the container. It is used when you want the container to behave like a specific executable.
+
+In other words, CMD is used to specify the default command to run, while ENTRYPOINT is used to specify the main process of the container.",True,Introduction_to_Docker.pdf p.7; Introduction_to_Docker.pdf p.2; Introduction_to_Docker.pdf p.6; Introduction_to_Docker.pdf p.5,7218,,
+20,What is the difference between CMD and ENTRYPOINT in a Dockerfile?,yes,no_rag,3,"In a Dockerfile, `CMD` and `ENTRYPOINT` are both used to specify the default command to run when a container is started. However, there is a key difference between them:
+
+* `CMD`: Specifies the default command to run when a container is started. If the command is not specified in the Dockerfile, the default value is an empty string, which means the container will not run anything by default. If you want to specify a default command, you need to use `CMD` with a command, e.g. `CMD [""echo"", ""Hello World""]`.
+* `ENTRYPOINT`: Specifies the command to run when a container is started. If the command is not specified in the Dockerfile, the default value is the command specified in the `ENTRYPOINT` instruction. If you want to specify a default command, you need to use `ENTRYPOINT` with a command, e.g. `ENTRYPOINT [""echo"", ""Hello World""]`. However, `ENTRYPOINT` overrides the default command specified in `CMD`.
+
+In summary, if you want to specify a default command that will be overridden by the `ENTRYPOINT` instruction, use `CMD`. If you want to specify a default command that will be used if no command is specified in the Dockerfile, use `ENTRYPOINT`.",,,14168,,
+21,How does Docker speed up the rebuild of an image?,yes,rag,1,"According to [1], Docker speeds up the rebuild of an image by using a caching mechanism. If a part of the Dockerfile has not changed, its layers are reused to speed up the build process.",True,Introduction_to_Docker.pdf p.6; Introduction_to_Docker.pdf p.9; Introduction_to_Docker.pdf p.8; Introduction_to_Docker.pdf p.3,8390,,
+21,How does Docker speed up the rebuild of an image?,yes,no_rag,1,"Docker speeds up the rebuild of an image by utilizing a caching mechanism. When you create or update a Docker image, Docker stores the resulting image in a cache directory. If you run the same command again, Docker checks the cache directory first to see if the image is already stored there. If it is, Docker can skip the rebuild process and use the cached image, significantly reducing the time it takes to rebuild the image.",,,5278,,
+21,How does Docker speed up the rebuild of an image?,yes,rag,2,"According to [1], Docker speeds up the rebuild of an image by using a caching mechanism. If a part of the Dockerfile has not changed, its layers are reused to speed up the build process.",True,Introduction_to_Docker.pdf p.6; Introduction_to_Docker.pdf p.9; Introduction_to_Docker.pdf p.8; Introduction_to_Docker.pdf p.3,2394,,
+21,How does Docker speed up the rebuild of an image?,yes,no_rag,2,"Docker speeds up the rebuild of an image by utilizing a caching mechanism. When you create or update a Dockerfile, Docker checks if the resulting image already exists in its cache. If it does, Docker can reuse the existing image instead of rebuilding it from scratch. This process is called ""image caching"" or ""layer caching"".
+
+Here's how it works:
+
+1. Docker creates a temporary directory to build the image.
+2. Docker creates a list of layers that need to be updated or rebuilt.
+3. Docker checks the cache for the required layers.
+4. If a layer is found in the cache, Docker reuses the existing layer instead of rebuilding it.
+5. Docker updates the list of layers that need to be rebuilt.
+6. Docker rebuilds the layers that need to be updated or rebuilt.
+7. Docker combines the reused layers with the new layers to create the final image.
+
+By reusing existing layers, Docker can significantly speed up the rebuild process, especially for large images or when building images from scratch.",,,10848,,
+21,How does Docker speed up the rebuild of an image?,yes,rag,3,"According to [1], Docker speeds up the rebuild of an image by using a caching mechanism. If a part of the Dockerfile has not changed, its layers are reused to speed up the build process.",True,Introduction_to_Docker.pdf p.6; Introduction_to_Docker.pdf p.9; Introduction_to_Docker.pdf p.8; Introduction_to_Docker.pdf p.3,2542,,
+21,How does Docker speed up the rebuild of an image?,yes,no_rag,3,"Docker speeds up the rebuild of an image by utilizing a caching mechanism. When you create or update a Docker image, Docker stores the resulting image in a cache directory. If you run the same command again, Docker checks the cache directory first to see if the image is already stored there. If it is, Docker can skip the rebuild process and use the cached image, significantly reducing the time it takes to rebuild the image.",,,5058,,
+22,What does the dot at the end of docker build -t name:tag . mean?,yes,rag,1,"The dot (.) at the end of the command ""docker build -t <image_name:tag> ."" indicates the current directory from which Docker will read the Dockerfile and all the files needed to create the image.",True,Introduction_to_Docker.pdf p.9; Introduction_to_Docker.pdf p.8; Introduction_to_Docker.pdf p.11; Introduction_to_Docker.pdf p.12,8921,,
+22,What does the dot at the end of docker build -t name:tag . mean?,yes,no_rag,1,The dot at the end of `docker build -t name:tag .` is a convention to indicate that the current directory (`.`) is the context for the build. It tells Docker to build the image from the files in the current directory.,,,2995,,
+22,What does the dot at the end of docker build -t name:tag . mean?,yes,rag,2,"The dot (.) at the end of the command ""docker build -t <image_name:tag> ."" indicates the current directory from which Docker will read the Dockerfile and all the files needed to create the image.",True,Introduction_to_Docker.pdf p.9; Introduction_to_Docker.pdf p.8; Introduction_to_Docker.pdf p.11; Introduction_to_Docker.pdf p.12,2493,,
+22,What does the dot at the end of docker build -t name:tag . mean?,yes,no_rag,2,"The dot at the end of `docker build -t name:tag .` is a special syntax in Dockerfile instructions.
+
+It tells Docker to use the current directory (.) as the context for the build, rather than relying on the default directory specified in the Dockerfile.
+
+In other words, it tells Docker to build the image from the files in the current directory, rather than looking for a Dockerfile in the directory specified in the `FROM` instruction.",,,4942,,
+22,What does the dot at the end of docker build -t name:tag . mean?,yes,rag,3,"The dot (.) at the end of the command ""docker build -t <image_name:tag> ."" indicates the current directory from which Docker will read the Dockerfile and all the files needed to create the image.",True,Introduction_to_Docker.pdf p.9; Introduction_to_Docker.pdf p.8; Introduction_to_Docker.pdf p.11; Introduction_to_Docker.pdf p.12,2522,,
+22,What does the dot at the end of docker build -t name:tag . mean?,yes,no_rag,3,"The dot at the end of `docker build -t name:tag .` is a special syntax in Dockerfile instructions.
+
+It tells Docker to use the current directory (.) as the context for the build, rather than relying on the default directory specified in the Dockerfile.
+
+In other words, it tells Docker to build the image from the files in the current directory, rather than looking for a Dockerfile in the directory specified in the `FROM` instruction.",,,4761,,
+23,Which tag does Docker use if none is specified?,yes,rag,1,"According to the course passages, if no tag is specified, Docker automatically uses the default 'latest' tag.",True,Introduction_to_Docker.pdf p.11; Introduction_to_Docker.pdf p.12; Introduction_to_Docker.pdf p.9; Introduction_to_Docker.pdf p.8,7410,,
+23,Which tag does Docker use if none is specified?,yes,no_rag,1,"Docker uses the ""default"" tag if none is specified.",,,1055,,
+23,Which tag does Docker use if none is specified?,yes,rag,2,"According to the course passages, if no tag is specified, Docker automatically uses the default 'latest' tag.",True,Introduction_to_Docker.pdf p.11; Introduction_to_Docker.pdf p.12; Introduction_to_Docker.pdf p.9; Introduction_to_Docker.pdf p.8,1321,,
+23,Which tag does Docker use if none is specified?,yes,no_rag,2,"Docker uses the ""default"" tag if none is specified.",,,791,,
+23,Which tag does Docker use if none is specified?,yes,rag,3,"According to the course passages, if no tag is specified, Docker automatically uses the default 'latest' tag.",True,Introduction_to_Docker.pdf p.11; Introduction_to_Docker.pdf p.12; Introduction_to_Docker.pdf p.9; Introduction_to_Docker.pdf p.8,1628,,
+23,Which tag does Docker use if none is specified?,yes,no_rag,3,"Docker uses the ""default"" tag if none is specified.",,,759,,
+24,What do the -d and -p options of docker run do?,yes,rag,1,"According to [1] (page 13), the -d option runs the container in detached mode (in the background), and the -p option exposes a container port on the host machine (e.g. -p 8080:80).",True,Introduction_to_Docker.pdf p.13; Introduction_to_Docker.pdf p.11; Introduction_to_Docker.pdf p.12; Introduction_to_Docker.pdf p.16,9123,,
+24,What do the -d and -p options of docker run do?,yes,no_rag,1,"The `-d` option in `docker run` starts a container in detached mode, allowing you to run multiple containers at the same time without having to manually stop them.
+
+The `-p` option in `docker run` maps a container's port to the host machine's port, allowing you to access the container's services from outside the container.",,,3819,,
+24,What do the -d and -p options of docker run do?,yes,rag,2,"According to [1] (Introduction_to_Docker.pdf, page 13), the -d option runs the container in detached mode (in the background), and the -p option exposes a container port on the host machine (e.g. -p 8080:80).",True,Introduction_to_Docker.pdf p.13; Introduction_to_Docker.pdf p.11; Introduction_to_Docker.pdf p.12; Introduction_to_Docker.pdf p.16,3178,,
+24,What do the -d and -p options of docker run do?,yes,no_rag,2,"The `-d` option in `docker run` starts a container in detached mode, allowing you to run multiple containers at the same time without having to manually stop them.
+
+The `-p` option in `docker run` maps a container's port to the host machine's port, allowing you to access the container's services from outside the container.",,,3873,,
+24,What do the -d and -p options of docker run do?,yes,rag,3,"According to [1] (Introduction_to_Docker.pdf, page 13), the -d option runs the container in detached mode (in the background), and the -p option exposes a container port on the host machine (e.g. -p 8080:80).",True,Introduction_to_Docker.pdf p.13; Introduction_to_Docker.pdf p.11; Introduction_to_Docker.pdf p.12; Introduction_to_Docker.pdf p.16,3172,,
+24,What do the -d and -p options of docker run do?,yes,no_rag,3,"The `-d` option in `docker run` starts a container in detached mode, allowing you to run multiple containers at the same time without having to manually stop them.
+
+The `-p` option in `docker run` maps a container's port to the host machine's port, allowing you to access the container's services from outside the container.",,,3540,,
+25,What does the -it option of docker exec do?,yes,rag,1,"The -it option of docker exec allows interactive access to the container, keeping the stdin open (allows you to interact with the shell) and assigning a tty (interactive terminal interface).",True,Introduction_to_Docker.pdf p.14; Introduction_to_Docker.pdf p.15; Introduction_to_Docker.pdf p.2; Introduction_to_Docker.pdf p.4,8335,,
+25,What does the -it option of docker exec do?,yes,no_rag,1,"The `-it` option of `docker exec` allows you to run a command inside a container and keeps the standard input open, allowing you to interact with the container as if you were running the command directly inside the container.",,,2638,,
+25,What does the -it option of docker exec do?,yes,rag,2,"The -it option of docker exec allows interactive access to the container, keeping the stdin open (allows you to interact with the shell) and assigning a tty (interactive terminal interface).",True,Introduction_to_Docker.pdf p.14; Introduction_to_Docker.pdf p.15; Introduction_to_Docker.pdf p.2; Introduction_to_Docker.pdf p.4,2414,,
+25,What does the -it option of docker exec do?,yes,no_rag,2,"The `-it` option of `docker exec` allows you to run a command inside a container and keeps the standard input, output, and error streams open, allowing you to interact with the container as if you were running the command directly inside it.",,,2643,,
+25,What does the -it option of docker exec do?,yes,rag,3,"The -it option of docker exec allows interactive access to the container, keeping the stdin open (allows you to interact with the shell) and assigning a tty (interactive terminal interface).",True,Introduction_to_Docker.pdf p.14; Introduction_to_Docker.pdf p.15; Introduction_to_Docker.pdf p.2; Introduction_to_Docker.pdf p.4,2092,,
+25,What does the -it option of docker exec do?,yes,no_rag,3,"The `-it` option of `docker exec` allows you to run a command inside a container and keeps the standard input, output, and error streams open, allowing you to interact with the container as if you were running the command directly inside it.",,,2565,,
+26,When are bind mounts better and when are Docker volumes better?,yes,rag,1,"According to the course passages, bind mounts are better during development because they allow you to edit files in real time without reconstructing the image ([1]). Docker volumes are preferable in production because they are managed directly by Docker and are more portable between different environments ([1]).
+
+In other words, bind mounts are better for development, while Docker volumes are better for production.",True,Introduction_to_Docker.pdf p.18; Introduction_to_Docker.pdf p.17; Introduction_to_Docker.pdf p.4; Introduction_to_Docker.pdf p.5,11815,,
+26,When are bind mounts better and when are Docker volumes better?,yes,no_rag,1,"Bind mounts are better when you want to persist data from the host file system into a container, and you don't need to persist data across container restarts. They are also useful when you want to access host files or directories from within the container.
+
+Docker volumes, on the other hand, are better when you want to persist data across container restarts, and you want to decouple the data from the container's file system. They are also useful when you want to share data between containers, or when you want to use a persistent storage solution.",,,5941,,
+26,When are bind mounts better and when are Docker volumes better?,yes,rag,2,"According to the course passages, bind mounts are better during development because they allow you to edit files in real time without reconstructing the image ([1]). On the other hand, Docker volumes are preferable in production because they are managed directly by Docker and are more portable between different environments ([1]).",True,Introduction_to_Docker.pdf p.18; Introduction_to_Docker.pdf p.17; Introduction_to_Docker.pdf p.4; Introduction_to_Docker.pdf p.5,3693,,
+26,When are bind mounts better and when are Docker volumes better?,yes,no_rag,2,"Bind mounts are better when you want to persist data from the host file system into a container, and you don't need to persist data across container restarts. They are also useful when you want to access host files or directories from within the container.
+
+Docker volumes, on the other hand, are better when you want to persist data across container restarts, and you want to decouple the data from the container's file system. They are also useful when you want to share data between containers, or when you want to use a persistent storage solution.",,,5823,,
+26,When are bind mounts better and when are Docker volumes better?,yes,rag,3,"According to the course passages, bind mounts are better during development because they allow you to edit files in real time without reconstructing the image ([1]). On the other hand, Docker volumes are preferable in production because they are managed directly by Docker and are more portable between different environments ([1]).",True,Introduction_to_Docker.pdf p.18; Introduction_to_Docker.pdf p.17; Introduction_to_Docker.pdf p.4; Introduction_to_Docker.pdf p.5,3386,,
+26,When are bind mounts better and when are Docker volumes better?,yes,no_rag,3,"Bind mounts are better when you want to persist data from the host file system into a container, and you don't need to persist data across container restarts. They are also useful when you want to access host files or directories from within the container.
+
+Docker volumes, on the other hand, are better when you want to persist data across container restarts, and you want to decouple the data from the container's file system. They are also useful when you want to share data between containers, or when you want to use a persistent storage solution.",,,6030,,
+27,How can two containers communicate?,yes,rag,1,"According to [2], Docker containers can communicate with each other by connecting to the same network. To do this, you can run a container with the `--network` flag, followed by the name of the network you want to connect to. For example: `docker run --network <network_name> <image_name:tag>`.",True,Introduction_to_Docker.pdf p.4; Introduction_to_Docker.pdf p.20; Introduction_to_Docker.pdf p.14; Introduction_to_Docker.pdf p.15,8242,,
+27,How can two containers communicate?,yes,no_rag,1,"Containers, being inanimate objects, cannot communicate with each other in the classical sense. However, they can be designed to interact with each other through various means, such as:
+
+* Sensors and actuators: Containers can be equipped with sensors to detect changes in their environment, and actuators to respond to those changes.
+* Computer interfaces: Containers can be connected to computers or other devices that can send and receive data, allowing them to communicate with each other.
+* Radio frequency identification (RFID): Containers can be equipped with RFID tags that can be read by other containers or devices, allowing them to communicate.
+
+These methods enable containers to interact with each other and their environment, but they do not constitute true communication in the sense of exchanging information in a meaningful way.",,,8152,,
+27,How can two containers communicate?,yes,rag,2,"According to [2], Docker containers can communicate with each other by connecting to the same network. To do this, you can create a network using the command ""docker network create <network_name>"" and then connect a container to the network using the command ""docker run --network <network_name> <image_name:tag>"". Containers connected to the same network can communicate with each other using the container name as the hostname.",True,Introduction_to_Docker.pdf p.4; Introduction_to_Docker.pdf p.20; Introduction_to_Docker.pdf p.14; Introduction_to_Docker.pdf p.15,4690,,
+27,How can two containers communicate?,yes,no_rag,2,"Containers, being inanimate objects, cannot communicate with each other in the classical sense. However, they can be designed to interact with each other through various means, such as:
+
+* Sensors and actuators: Containers can be equipped with sensors to detect changes in their environment and actuators to respond to those changes.
+* Software and programming: Containers can be programmed to communicate with each other through APIs, messages, or other digital interfaces.
+* Human interaction: Containers can be designed to be used by humans, who can interact with them and provide instructions or feedback.
+
+In general, communication between containers is achieved through technology and design, rather than through any inherent ability to communicate with each other.",,,7260,,
+27,How can two containers communicate?,yes,rag,3,"According to [2], Docker containers can communicate with each other by connecting to the same network. To do this, you can create a network using the command ""docker network create <network_name>"" and then connect a container to the network using the command ""docker run --network <network_name> <image_name:tag>"". Containers connected to the same network can communicate with each other using the container name as the hostname.",True,Introduction_to_Docker.pdf p.4; Introduction_to_Docker.pdf p.20; Introduction_to_Docker.pdf p.14; Introduction_to_Docker.pdf p.15,4717,,
+27,How can two containers communicate?,yes,no_rag,3,"Containers, being inanimate objects, cannot communicate with each other in the classical sense. However, they can be designed to interact with each other through various means, such as:
+
+* Sensors and actuators: Containers can be equipped with sensors to detect changes in their environment and actuators to respond to those changes.
+* Software and programming: Containers can be programmed to communicate with each other through APIs, messages, or other digital interfaces.
+* Human interaction: Containers can be designed to be used by humans, who can interact with them and provide instructions or feedback.
+
+In general, communication between containers is achieved through technology and design, rather than through any inherent ability to communicate with each other.",,,7158,,
+28,What is Docker Compose?,yes,rag,1,"According to [1] and [3], Docker Compose is a tool that allows you to define, configure, and manage multiple containers as a single application.",True,Introduction_to_Docker.pdf p.21; Introduction_to_Docker.pdf p.2; Introduction_to_Docker.pdf p.23; Introduction_to_Docker.pdf p.24,8618,,
+28,What is Docker Compose?,yes,no_rag,1,"Docker Compose is a tool for defining and running multi-container Docker applications. It allows you to define services, their dependencies, and the resources they require, and then runs them in a single command. This simplifies the process of managing complex containerized applications and makes it easier to develop, test, and deploy them.",,,3579,,
+28,What is Docker Compose?,yes,rag,2,"According to [1] and [3], Docker Compose is a tool that allows you to define, configure, and manage multiple containers as a single application.",True,Introduction_to_Docker.pdf p.21; Introduction_to_Docker.pdf p.2; Introduction_to_Docker.pdf p.23; Introduction_to_Docker.pdf p.24,1937,,
+28,What is Docker Compose?,yes,no_rag,2,"Docker Compose is a tool for defining and running multi-container Docker applications. It allows you to define services, their dependencies, and the resources they require, and then runs them in a single command. This simplifies the process of managing complex containerized applications and makes it easier to develop, test, and deploy them.",,,3602,,
+28,What is Docker Compose?,yes,rag,3,"According to [1] and [3], Docker Compose is a tool that allows you to define, configure, and manage multiple containers as a single application.",True,Introduction_to_Docker.pdf p.21; Introduction_to_Docker.pdf p.2; Introduction_to_Docker.pdf p.23; Introduction_to_Docker.pdf p.24,1922,,
+28,What is Docker Compose?,yes,no_rag,3,"Docker Compose is a tool for defining and running multi-container Docker applications. It allows you to define services, their dependencies, and the resources they require, and then runs them in a single command. This simplifies the process of managing complex containerized applications and makes it easier to develop, test, and deploy them.",,,3403,,
+29,What does the depends_on field of a Compose file define?,yes,rag,1,"According to [4] (Introduction_to_Docker.pdf, page 21), the depends_on field in a Compose file defines the startup dependencies between containers.",True,Introduction_to_Docker.pdf p.23; Introduction_to_Git.pdf p.17; Introduction_to_Git.pdf p.6; Introduction_to_Docker.pdf p.21,9193,,
+29,What does the depends_on field of a Compose file define?,yes,no_rag,1,"The `depends_on` field in a Compose file defines the services that a service depends on, meaning it requires those services to be running before it can be started.",,,2654,,
+29,What does the depends_on field of a Compose file define?,yes,rag,2,"According to [4] (Introduction_to_Docker.pdf, page 21), the depends_on field in a Compose file defines the startup dependencies between containers.",True,Introduction_to_Docker.pdf p.23; Introduction_to_Git.pdf p.17; Introduction_to_Git.pdf p.6; Introduction_to_Docker.pdf p.21,2473,,
+29,What does the depends_on field of a Compose file define?,yes,no_rag,2,"The `depends_on` field in a Compose file defines the services that a service depends on, meaning it requires them to be running before it can be started.",,,1790,,
+29,What does the depends_on field of a Compose file define?,yes,rag,3,"According to [4] (Introduction_to_Docker.pdf, page 21), the depends_on field in a Compose file defines the startup dependencies between containers.",True,Introduction_to_Docker.pdf p.23; Introduction_to_Git.pdf p.17; Introduction_to_Git.pdf p.6; Introduction_to_Docker.pdf p.21,2262,,
+29,What does the depends_on field of a Compose file define?,yes,no_rag,3,"The `depends_on` field in a Compose file defines the services that a service depends on, meaning it requires them to be running before it can be started.",,,1759,,
+30,Does docker-compose down remove the volumes declared in the file?,yes,rag,1,"No, according to [1], the command ""docker-compose down"" does not remove volumes explicitly declared in the file. To do this, you need to enter the --volume flag.",True,Introduction_to_Docker.pdf p.24; Introduction_to_Docker.pdf p.17; Introduction_to_Docker.pdf p.18; Introduction_to_Docker.pdf p.21,9228,,
+30,Does docker-compose down remove the volumes declared in the file?,yes,no_rag,1,"No, `docker-compose down` does not remove the volumes declared in the `docker-compose.yml` file. To remove volumes, use `docker-compose down -v` or `docker-compose volume rm <volume_name>`.",,,2999,,
+30,Does docker-compose down remove the volumes declared in the file?,yes,rag,2,"No, according to [1], the command ""docker-compose down"" does not remove volumes explicitly declared in the file. To do this, you need to enter the --volume flag.",True,Introduction_to_Docker.pdf p.24; Introduction_to_Docker.pdf p.17; Introduction_to_Docker.pdf p.18; Introduction_to_Docker.pdf p.21,2736,,
+30,Does docker-compose down remove the volumes declared in the file?,yes,no_rag,2,"No, Docker Compose's `down` command only removes the containers, not the volumes. To remove the volumes, you need to use the `volume delete` command or the `down` command with the `--volumes` option, like this: `docker-compose down --volumes`.",,,3112,,
+30,Does docker-compose down remove the volumes declared in the file?,yes,rag,3,"No, according to [1], the command ""docker-compose down"" does not remove volumes explicitly declared in the file. To do this, you need to enter the --volume flag.",True,Introduction_to_Docker.pdf p.24; Introduction_to_Docker.pdf p.17; Introduction_to_Docker.pdf p.18; Introduction_to_Docker.pdf p.21,2170,,
+30,Does docker-compose down remove the volumes declared in the file?,yes,no_rag,3,"No, Docker Compose's `down` command only removes the containers, not the volumes. To remove the volumes, you need to use the `volume delete` command or the `down` command with the `--volumes` option, like this: `docker-compose down --volumes`.",,,3644,,
+31,What is the purpose of identifying research gaps in a state of the art?,yes,rag,1,"According to [1], the purpose of identifying research gaps in a state of the art is to ""find limitations, unresolved issues, or missing elements in current studies"" and to ""position our own work strategically and provide a meaningful contribution to the research field!""",True,State_of_the_Art.pdf p.2; Part_2_-_Publishing_Scientific_Papers.pdf p.2; Part_2_-_Publishing_Scientific_Papers.pdf p.6; Part_1_-_Publishing_Scientific_Papers.pdf p.3,12551,,
+31,What is the purpose of identifying research gaps in a state of the art?,yes,no_rag,1,"The purpose of identifying research gaps in a state of the art is to:
+
+1. Determine the current knowledge and understanding on a specific topic.
+2. Identify areas where research is lacking or incomplete.
+3. Pinpoint opportunities for new research and innovation.
+4. Inform the development of research questions, objectives, and hypotheses.
+5. Guide the direction of future research and studies.
+
+By identifying research gaps, researchers can focus on addressing the most pressing and significant knowledge gaps, ultimately contributing to the advancement of the field and generating new insights.",,,6075,,
+31,What is the purpose of identifying research gaps in a state of the art?,yes,rag,2,"According to [1], the purpose of identifying research gaps in a state of the art is to ""find limitations, unresolved issues, or missing elements in current studies"" and to ""position our own work strategically and provide a meaningful contribution to the research field!""",True,State_of_the_Art.pdf p.2; Part_2_-_Publishing_Scientific_Papers.pdf p.2; Part_2_-_Publishing_Scientific_Papers.pdf p.6; Part_1_-_Publishing_Scientific_Papers.pdf p.3,3134,,
+31,What is the purpose of identifying research gaps in a state of the art?,yes,no_rag,2,"The purpose of identifying research gaps in a state of the art is to:
+
+1. Determine the current knowledge and understanding on a specific topic.
+2. Identify areas where further research is needed to advance the field.
+3. Develop a research agenda and prioritize future research directions.
+4. Inform the development of new research questions, hypotheses, and objectives.
+5. Facilitate the creation of a cohesive and focused research program.
+
+By identifying research gaps, researchers can identify opportunities to make meaningful contributions to the field and advance the state of the art.",,,5934,,
+31,What is the purpose of identifying research gaps in a state of the art?,yes,rag,3,"According to [1], the purpose of identifying research gaps in a state of the art is to ""find limitations, unresolved issues, or missing elements in current studies"" and to ""position our own work strategically and provide a meaningful contribution to the research field!""",True,State_of_the_Art.pdf p.2; Part_2_-_Publishing_Scientific_Papers.pdf p.2; Part_2_-_Publishing_Scientific_Papers.pdf p.6; Part_1_-_Publishing_Scientific_Papers.pdf p.3,3137,,
+31,What is the purpose of identifying research gaps in a state of the art?,yes,no_rag,3,"The purpose of identifying research gaps in a state of the art is to:
+
+1. Determine the current knowledge and understanding on a specific topic.
+2. Identify areas where further research is needed to advance the field.
+3. Develop a research agenda and prioritize future research directions.
+4. Inform the development of new research questions, hypotheses, and objectives.
+5. Facilitate the creation of a cohesive and focused research program.
+
+By identifying research gaps, researchers can identify opportunities to make meaningful contributions to the field and advance the state of the art.",,,5461,,
+32,How does LaTeX manage a bibliography?,yes,rag,1,"According to [1], LaTeX manages a bibliography by using an external file with a .bib extension, which contains the source information (title, author, year, journal, etc.). To work with bibliographies in LaTeX, you must import the package and specify a bibliography style in the preamble, and then insert the bibliography file at the end of the document using the command \bibliography{path_file_bib}. LaTeX will automatically generate the “References” section using the data from the .bib file.",True,State_of_the_Art.pdf p.4; State_of_the_Art.pdf p.3; State_of_the_Art.pdf p.5; State_of_the_Art.pdf p.6,14598,,
+32,How does LaTeX manage a bibliography?,yes,no_rag,1,"LaTeX manages a bibliography through the use of the `biblatex` or `bibstyle` packages. Here's a general overview:
+
+1. You create a bibliography file (usually with a `.bib` extension) containing the citations you want to include.
+2. You include the bibliography file in your LaTeX document using the `\bibliographystyle` and `\bibliography` commands.
+3. The `biblatex` package allows you to specify citation styles, such as `authoryear` or `apacite`.
+4. The `bibstyle` package allows you to specify a bibliography style, such as `plain` or `alpha`.
+
+For example:
+```latex
+\documentclass{article}
+\usepackage[style=authoryear]{biblatex}
+
+\addbibresource{references.bib}
+
+\begin{document}
+\citep{author:year}
+\end{document}
+```
+This will include the bibliography file `references.bib` and format the citation according to the `authoryear` style.",,,12054,,
+32,How does LaTeX manage a bibliography?,yes,rag,2,"According to [1], to manage a bibliography in LaTeX, you must:
+
+1. Import the natbib package and specify a bibliography style in the preamble.
+2. Insert the bibliography file at the end of the document using the \bibliography command.
+
+LaTeX will automatically generate the ""References"" section using the data from the .bib file.",True,State_of_the_Art.pdf p.4; State_of_the_Art.pdf p.3; State_of_the_Art.pdf p.5; State_of_the_Art.pdf p.6,4665,,
+32,How does LaTeX manage a bibliography?,yes,no_rag,2,"LaTeX manages a bibliography through the use of the `biblatex` or `bibstyle` packages. Here's a general overview:
+
+1. You create a bibliography file (usually with a `.bib` extension) containing the citations you want to include.
+2. You include the bibliography file in your LaTeX document using the `\bibliographystyle` and `\bibliography` commands.
+3. The `biblatex` package allows you to specify citation styles, such as `authoryear` or `apacite`.
+4. The `bibstyle` package allows you to specify a bibliography style, such as `plain` or `alpha`.
+
+For example:
+```latex
+\documentclass{article}
+\usepackage{biblatex}
+\usepackage{filecontents}
+
+\begin{document}
+
+\addcontentsline{toc}{section}{Bibliography}
+\printbibliography
+
+\end{document}
+```
+In this example, we include the `biblatex` package and create a bibliography file using `filecontents`. We then use `\printbibliography` to display the bibliography.",,,12742,,
+32,How does LaTeX manage a bibliography?,yes,rag,3,"According to [1], to manage a bibliography in LaTeX, you must:
+
+1. Import the natbib package and specify a bibliography style in the preamble.
+2. Insert the bibliography file at the end of the document using the \bibliography command.
+
+LaTeX will automatically generate the ""References"" section using the data from the .bib file.",True,State_of_the_Art.pdf p.4; State_of_the_Art.pdf p.3; State_of_the_Art.pdf p.5; State_of_the_Art.pdf p.6,4231,,
+32,How does LaTeX manage a bibliography?,yes,no_rag,3,"LaTeX manages a bibliography through the use of the `biblatex` or `bibstyle` packages. Here's a general overview:
+
+1. You create a bibliography file (usually with a `.bib` extension) containing the citations you want to include.
+2. You include the bibliography file in your LaTeX document using the `\bibliographystyle` and `\bibliography` commands.
+3. The `biblatex` package allows you to specify citation styles, such as `authoryear` or `apacite`.
+4. The `bibstyle` package allows you to specify a bibliography style, such as `plain` or `alpha`.
+
+For example:
+```latex
+\documentclass{article}
+\usepackage{biblatex}
+\usepackage{filecontents}
+
+\begin{document}
+
+\addcontentsline{toc}{section}{Bibliography}
+\printbibliography
+
+\end{document}
+```
+In this example, we include the `biblatex` package and create a bibliography file using `filecontents`. We then use `\printbibliography` to display the bibliography.",,,12192,,
+33,Which tool does the course suggest for collecting papers?,yes,rag,1,"According to passage [1], the course suggests using Zotero as a very useful tool for collecting documents (papers).",True,State_of_the_Art.pdf p.5; Part_1_-_Publishing_Scientific_Papers.pdf p.3; Part_1_-_Publishing_Scientific_Papers.pdf p.4; Part_2_-_Publishing_Scientific_Papers.pdf p.5,9272,,
+33,Which tool does the course suggest for collecting papers?,yes,no_rag,1,"I'm not aware of any specific tool suggested by the course for collecting papers. Can you please provide more context or information about the course, such as the instructor's name or the course title? I'll do my best to help you find the answer.",,,3617,,
+33,Which tool does the course suggest for collecting papers?,yes,rag,2,"According to passage [1], the course suggests using Zotero as a very useful tool for collecting documents (papers).",True,State_of_the_Art.pdf p.5; Part_1_-_Publishing_Scientific_Papers.pdf p.3; Part_1_-_Publishing_Scientific_Papers.pdf p.4; Part_2_-_Publishing_Scientific_Papers.pdf p.5,1550,,
+33,Which tool does the course suggest for collecting papers?,yes,no_rag,2,I'm not aware of any specific tool suggested in the course for collecting papers. Can you please check the course materials or ask your instructor for more information?,,,1652,,
+33,Which tool does the course suggest for collecting papers?,yes,rag,3,"According to passage [1], the course suggests using Zotero as a very useful tool for collecting documents (papers).",True,State_of_the_Art.pdf p.5; Part_1_-_Publishing_Scientific_Papers.pdf p.3; Part_1_-_Publishing_Scientific_Papers.pdf p.4; Part_2_-_Publishing_Scientific_Papers.pdf p.5,1378,,
+33,Which tool does the course suggest for collecting papers?,yes,no_rag,3,I'm not aware of any specific tool suggested in the course for collecting papers. Can you please check the course materials or ask your instructor for more information?,,,1623,,
+34,How can you quickly discard papers that are not relevant?,yes,rag,1,"According to [1], to quickly discard papers not relevant to your work, it is sufficient to evaluate the title and abstract!",True,State_of_the_Art.pdf p.5; Part_2_-_Publishing_Scientific_Papers.pdf p.5; Part_1_-_Publishing_Scientific_Papers.pdf p.7; Part_2_-_Publishing_Scientific_Papers.pdf p.2,5754,,
+34,How can you quickly discard papers that are not relevant?,yes,no_rag,1,"To quickly discard papers that are not relevant, you can use the ""2-minute rule"" and the ""Pareto principle"". 
+
+The 2-minute rule: If a paper can be discarded in less than 2 minutes, do so immediately. 
+
+The Pareto principle: Focus on the top 20% of papers that will have the greatest impact, and discard the rest.",,,4075,,
+34,How can you quickly discard papers that are not relevant?,yes,rag,2,"According to [1], you can quickly discard papers that are not relevant by evaluating the title and abstract.",True,State_of_the_Art.pdf p.5; Part_2_-_Publishing_Scientific_Papers.pdf p.5; Part_1_-_Publishing_Scientific_Papers.pdf p.7; Part_2_-_Publishing_Scientific_Papers.pdf p.2,1389,,
+34,How can you quickly discard papers that are not relevant?,yes,no_rag,2,"To quickly discard papers that are not relevant, you can use the ""PQRST"" method:
+
+P - Pick up the paper and glance at the title and author
+Q - Question its relevance to the topic
+R - Read the abstract or introduction to get a better sense of its content
+S - Scan the paper for keywords or phrases that match your search terms
+T - Toss the paper if it doesn't match, or take a closer look if it's borderline
+
+This method can help you quickly evaluate papers and focus on the most relevant ones.",,,5771,,
+34,How can you quickly discard papers that are not relevant?,yes,rag,3,"According to [1], you can quickly discard papers that are not relevant by evaluating the title and abstract.",True,State_of_the_Art.pdf p.5; Part_2_-_Publishing_Scientific_Papers.pdf p.5; Part_1_-_Publishing_Scientific_Papers.pdf p.7; Part_2_-_Publishing_Scientific_Papers.pdf p.2,1330,,
+34,How can you quickly discard papers that are not relevant?,yes,no_rag,3,"To quickly discard papers that are not relevant, you can use the ""PQRST"" method:
+
+P - Pick up the paper and glance at the title and author
+Q - Question its relevance to the topic
+R - Read the abstract or introduction to get a better sense of its content
+S - Scan the paper for keywords or phrases that match your search terms
+T - Toss the paper if it doesn't match, or take a closer look if it's borderline
+
+This method can help you quickly evaluate papers and focus on the most relevant ones.",,,6412,,
+35,What is the difference between \citet and \citep?,yes,rag,1,"According to [1], the difference between \citet and \citep is that \citet produces a citation integrated into the text, while \citep produces a citation in parentheses.",True,State_of_the_Art.pdf p.6; State_of_the_Art.pdf p.4; Part_2_-_Publishing_Scientific_Papers.pdf p.21; Part_2_-_Publishing_Scientific_Papers.pdf p.2,9579,,
+35,What is the difference between \citet and \citep?,yes,no_rag,1,"The difference between \citet and \citep is the placement of the citation number in relation to the punctuation mark.
+
+- \citet is used for in-text citations with a superscript number, where the number is placed above the punctuation mark (e.g., (Smith 2020)).
+- \citep is used for in-text citations with a superscript number, where the number is placed below the punctuation mark (e.g., Smith (2020)).",,,5266,,
+35,What is the difference between \citet and \citep?,yes,rag,2,"According to [1], the difference between \citet and \citep is that \citet produces a citation integrated into the text, while \citep produces a citation in parentheses.",True,State_of_the_Art.pdf p.6; State_of_the_Art.pdf p.4; Part_2_-_Publishing_Scientific_Papers.pdf p.21; Part_2_-_Publishing_Scientific_Papers.pdf p.2,2713,,
+35,What is the difference between \citet and \citep?,yes,no_rag,2,"The difference between \citet and \citep is the placement of the citation number in relation to the punctuation mark.
+
+- \citet is used for in-text citations with a superscript number, where the number is placed above the punctuation mark (e.g., (Smith 2020)).
+- \citep is used for in-text citations with a superscript number, where the number is placed below the punctuation mark (e.g., Smith (2020)).",,,4862,,
+35,What is the difference between \citet and \citep?,yes,rag,3,"According to [1], the difference between \citet and \citep is that \citet produces a citation integrated into the text, while \citep produces a citation in parentheses.",True,State_of_the_Art.pdf p.6; State_of_the_Art.pdf p.4; Part_2_-_Publishing_Scientific_Papers.pdf p.21; Part_2_-_Publishing_Scientific_Papers.pdf p.2,2249,,
+35,What is the difference between \citet and \citep?,yes,no_rag,3,"The difference between \citet and \citep is the placement of the citation number in relation to the punctuation mark.
+
+- \citet is used for in-text citations with a superscript number, where the number is placed above the punctuation mark (e.g., (Smith 2020)).
+- \citep is used for in-text citations with a superscript number, where the number is placed below the punctuation mark (e.g., Smith (2020)).",,,5269,,
+36,What is the purpose of the first page of a paper?,yes,rag,1,"According to [2], the purpose of the first page of a paper is to ""win them"" or ""lose them"" with the reviewer, by presenting a compelling argument that will make them want to read the rest of the paper.",True,Part_1_-_Publishing_Scientific_Papers.pdf p.1; Part_1_-_Publishing_Scientific_Papers.pdf p.6; Part_1_-_Publishing_Scientific_Papers.pdf p.8; Part_1_-_Publishing_Scientific_Papers.pdf p.5,9480,,
+36,What is the purpose of the first page of a paper?,yes,no_rag,1,"The first page of a paper, also known as the title page, serves several purposes:
+
+1. Provides the title of the paper and the author's name.
+2. Includes the title of the course and the university.
+3. May include the instructor's name and the date.
+4. Sets the tone and provides an overview of the paper's content.
+
+In general, the first page should be well-formatted, visually appealing, and clearly indicate the paper's purpose and scope.",,,5211,,
+36,What is the purpose of the first page of a paper?,yes,rag,2,"According to [2], the purpose of the first page of a paper is to ""win them"" or ""lose them"" with the reviewer, by presenting a compelling argument that will make them want to read the rest of the paper.",True,Part_1_-_Publishing_Scientific_Papers.pdf p.1; Part_1_-_Publishing_Scientific_Papers.pdf p.6; Part_1_-_Publishing_Scientific_Papers.pdf p.8; Part_1_-_Publishing_Scientific_Papers.pdf p.5,3085,,
+36,What is the purpose of the first page of a paper?,yes,no_rag,2,"The first page of a paper, also known as the title page, serves several purposes:
+
+1. Provides the title of the paper and the author's name.
+2. Includes the title of the course and the university.
+3. May include the instructor's name and the date.
+4. Sets the tone and establishes the formal tone of the paper.
+
+In essence, the first page of a paper is a formal introduction to the reader, providing essential information about the paper and its context.",,,4983,,
+36,What is the purpose of the first page of a paper?,yes,rag,3,"According to [2], the purpose of the first page of a paper is to ""win them"" or ""lose them"" with the reviewer, by presenting a compelling argument that will make them want to read the rest of the paper.",True,Part_1_-_Publishing_Scientific_Papers.pdf p.1; Part_1_-_Publishing_Scientific_Papers.pdf p.6; Part_1_-_Publishing_Scientific_Papers.pdf p.8; Part_1_-_Publishing_Scientific_Papers.pdf p.5,2828,,
+36,What is the purpose of the first page of a paper?,yes,no_rag,3,"The first page of a paper, also known as the title page, serves several purposes:
+
+1. Provides the title of the paper and the author's name.
+2. Includes the title of the course and the university.
+3. May include the instructor's name and the date.
+4. Sets the tone and establishes the formal tone of the paper.
+
+In essence, the first page of a paper is a formal introduction to the reader, providing essential information about the paper and its context.",,,5363,,
+37,"What is the relation between title, abstract and introduction?",yes,rag,1,"According to the course passages, the relation between title, abstract, and introduction is that:
+
+* The Title is the summary of the Abstract
+* The Abstract is the summary of the Introduction
+* The Introduction is the summary of the paper
+
+In other words, the title is a summary of the abstract, and the abstract is a summary of the introduction, which is a summary of the entire paper.",True,Part_1_-_Publishing_Scientific_Papers.pdf p.8; Part_1_-_Publishing_Scientific_Papers.pdf p.9; Part_2_-_Publishing_Scientific_Papers.pdf p.27; Part_1_-_Publishing_Scientific_Papers.pdf p.5,11457,,
+37,"What is the relation between title, abstract and introduction?",yes,no_rag,1,"In academic writing, the title, abstract, and introduction are interconnected components of a research paper or essay. Here's their relationship:
+
+1. **Title**: A brief, concise summary of the paper's content.
+2. **Abstract**: A brief summary (usually 150-250 words) of the entire paper, highlighting its main points, methodology, and conclusions.
+3. **Introduction**: A longer, more detailed explanation of the research topic, providing background information, context, and a clear statement of the research question or problem.
+
+The abstract is often seen as a ""summary of the introduction,"" and together, they provide a concise overview of the paper's content. The introduction, in turn, sets the stage for the rest of the paper, providing a clear direction for the reader.",,,8881,,
+37,"What is the relation between title, abstract and introduction?",yes,rag,2,"According to the course passages, the relation between title, abstract, and introduction is that:
+
+* The Title is the summary of the Abstract
+* The Abstract is the summary of the Introduction
+* The Introduction is the summary of the paper
+
+In other words, the title is a summary of the abstract, and the abstract is a summary of the introduction, which is a summary of the entire paper.",True,Part_1_-_Publishing_Scientific_Papers.pdf p.8; Part_1_-_Publishing_Scientific_Papers.pdf p.9; Part_2_-_Publishing_Scientific_Papers.pdf p.27; Part_1_-_Publishing_Scientific_Papers.pdf p.5,4492,,
+37,"What is the relation between title, abstract and introduction?",yes,no_rag,2,"In academic writing, the title, abstract, and introduction are interconnected components of a research paper or essay. Here's their relationship:
+
+1. **Title**: A brief, concise summary of the paper's content.
+2. **Abstract**: A brief summary (usually 150-250 words) of the entire paper, highlighting its main points, methodology, and conclusions.
+3. **Introduction**: A more detailed explanation of the research question, context, and significance of the study, which sets the stage for the rest of the paper.
+
+In essence, the abstract is a condensed version of the introduction, and the introduction provides more context and background information. The title is a standalone summary, while the abstract and introduction work together to provide a comprehensive overview of the paper's content and significance.",,,8201,,
+37,"What is the relation between title, abstract and introduction?",yes,rag,3,"According to the course passages, the relation between title, abstract, and introduction is that:
+
+* The Title is the summary of the Abstract
+* The Abstract is the summary of the Introduction
+* The Introduction is the summary of the paper
+
+In other words, the title is a summary of the abstract, and the abstract is a summary of the introduction, which is a summary of the entire paper.",True,Part_1_-_Publishing_Scientific_Papers.pdf p.8; Part_1_-_Publishing_Scientific_Papers.pdf p.9; Part_2_-_Publishing_Scientific_Papers.pdf p.27; Part_1_-_Publishing_Scientific_Papers.pdf p.5,4862,,
+37,"What is the relation between title, abstract and introduction?",yes,no_rag,3,"In academic writing, the title, abstract, and introduction are interconnected components of a research paper or essay. Here's their relationship:
+
+1. **Title**: A brief, concise summary of the paper's content.
+2. **Abstract**: A brief summary (usually 150-250 words) of the entire paper, highlighting its main points, methodology, and conclusions.
+3. **Introduction**: A more detailed explanation of the research question, context, and significance of the study, which sets the stage for the rest of the paper.
+
+In essence, the abstract is a condensed version of the introduction, and the introduction provides more context and background information. The title is a standalone summary, while the abstract and introduction work together to provide a comprehensive overview of the paper's content and significance.",,,8304,,
+38,What should an abstract contain?,yes,rag,1,"According to the course passages, an abstract should contain the following:
+
+1. A compelling first sentence to catch interest.
+2. Motivation (Why) - a brief explanation of the research question.
+3. Problem formulation (What) - a description of the case study, experiment, or empirical study.
+4. Method used (How) - a description of how the research was conducted.
+5. Context (data) (With what) - a description of the data used.
+6. Evaluation/Result (What we learned) - a brief summary of the findings.
+7. Contribution (emphasis!) - a statement of the research contribution and conclusion.
+8. Keywords (150-250 words in total) - a list of relevant keywords that repeat the track, conference, and specialization.
+
+Note that the abstract should be concise and written in a structured format, with the first sentence being particularly important.",True,Part_1_-_Publishing_Scientific_Papers.pdf p.9; Part_1_-_Publishing_Scientific_Papers.pdf p.8; Part_1_-_Publishing_Scientific_Papers.pdf p.9; Part_2_-_Publishing_Scientific_Papers.pdf p.27,16145,,
+38,What should an abstract contain?,yes,no_rag,1,"An abstract should contain a brief summary of the research, including:
+
+* Main research question or topic
+* Methodology used
+* Key findings
+* Conclusion or main contribution
+
+It should be concise, clear, and provide a clear overview of the research. Typically, an abstract is around 150-250 words in length.",,,4503,,
+38,What should an abstract contain?,yes,rag,2,"According to the course passages, an abstract should contain the following:
+
+1. A compelling first sentence to catch interest
+2. Motivation (Why) - a brief explanation of the research question
+3. Problem formulation (What) - a description of the case study, experiment, or empirical study
+4. Method used (How) - a description of how the research was conducted
+5. Context (data) (With what) - a description of the data used
+6. Evaluation/Result (What we learned) - a brief summary of the findings
+7. Contribution (emphasis!) - a statement of the research contribution and conclusion
+8. Keywords (150-250 words in total) - a list of relevant keywords that repeat the track, conference, and specialization search words.",True,Part_1_-_Publishing_Scientific_Papers.pdf p.9; Part_1_-_Publishing_Scientific_Papers.pdf p.8; Part_1_-_Publishing_Scientific_Papers.pdf p.9; Part_2_-_Publishing_Scientific_Papers.pdf p.27,9074,,
+38,What should an abstract contain?,yes,no_rag,2,"An abstract should contain a brief summary of the research, including:
+
+* Main research question or problem
+* Methodology used
+* Key findings
+* Conclusion or main contribution
+
+It should be concise, clear, and provide a clear overview of the research. Typically, an abstract is around 150-250 words in length.",,,3397,,
+38,What should an abstract contain?,yes,rag,3,"According to the course passages, an abstract should contain the following:
+
+1. A compelling first sentence to catch interest
+2. Motivation (Why) - a brief explanation of the research question
+3. Problem formulation (What) - a description of the case study, experiment, or empirical study
+4. Method used (How) - a description of how the research was conducted
+5. Context (data) (With what) - a description of the data used
+6. Evaluation/Result (What we learned) - a brief summary of the findings
+7. Contribution (emphasis!) - a statement of the research contribution and conclusion
+8. Keywords (150-250 words in total) - a list of relevant keywords that repeat the track, conference, and specialization search words.",True,Part_1_-_Publishing_Scientific_Papers.pdf p.9; Part_1_-_Publishing_Scientific_Papers.pdf p.8; Part_1_-_Publishing_Scientific_Papers.pdf p.9; Part_2_-_Publishing_Scientific_Papers.pdf p.27,9042,,
+38,What should an abstract contain?,yes,no_rag,3,"An abstract should contain a brief summary of the research, including:
+
+* Main research question or problem
+* Methodology used
+* Key findings
+* Conclusion or main contribution
+
+It should be concise, clear, and provide a clear overview of the research. Typically, an abstract is around 150-250 words in length.",,,3390,,
+39,Name some ways to get a paper rejected.,yes,rag,1,"According to the course passages, some ways to get a paper rejected are:
+
+* Babbling in long sentences
+* Poor English (using words just slightly wrong)
+* Subject predicate object! Filler words
+* Not staying focused. Being clear! Trying too much!
+* Not focusing on what the conference is about (!)
+* Repeating yourself several times – without any “novelty” in it
+* Using words or concepts that are not explained (wrong terminology)
+* Explaining the “wrong things”
+* Using commercial tools (e.g. Kubernetes, Containers etc) without explaining why and what you did
+* Not submitting the paper (as indicated by ""If you do not try – you cannot win! SUBMIT!"")",True,Part_1_-_Publishing_Scientific_Papers.pdf p.7; Part_2_-_Publishing_Scientific_Papers.pdf p.28; Part_2_-_Publishing_Scientific_Papers.pdf p.5; Part_1_-_Publishing_Scientific_Papers.pdf p.12,13844,,
+39,Name some ways to get a paper rejected.,yes,no_rag,1,"Here are some common reasons that can lead to a paper rejection:
+
+1. Lack of originality and plagiarism: Unoriginal ideas, copied content, or failure to properly cite sources.
+2. Poor grammar, punctuation, and spelling: Frequent errors can make the paper difficult to read and understand.
+3. Inadequate research and citations: Insufficient or inaccurate research, or failure to properly cite sources.
+4. Poor organization and structure: Disorganized content, lack of clear introduction, conclusion, or thesis statement.
+5. Failure to address the assignment requirements: Not meeting the requirements of the assignment, such as word count, format, or specific topics.
+6. Lack of clarity and concision: Vague or unclear arguments, or excessive use of jargon or technical terms.
+7. Inadequate analysis and supporting evidence: Failure to provide sufficient analysis, evidence, or supporting data to support arguments.
+8. Unprofessional tone and language: Using an unprofessional tone, language, or style that is not suitable for academic writing.
+9. Failure to address counterarguments: Not addressing potential counterarguments or criticisms of one's own arguments.
+10. Grammar and formatting errors in the reference list or bibliography.",,,13291,,
+39,Name some ways to get a paper rejected.,yes,rag,2,"According to the course passages, some ways to get a paper rejected are:
+
+* Babbling in long sentences (one thought, one sentence)
+* Poor English (using words just slightly wrong)
+* Subject predicate object! Filler words
+* Not staying focused. Being clear! Trying too much!
+* Not focusing on what the conference is about (!)
+* Repeating yourself several times – without any “novelty” in it
+* Using words or concepts that are not explained (wrong terminology)
+* Explaining the “wrong things”
+* Using commercial tools (e.g. Kubernetes, Containers etc) without explaining why and what you did
+* Not following the outline or structure of the paper.",True,Part_1_-_Publishing_Scientific_Papers.pdf p.7; Part_2_-_Publishing_Scientific_Papers.pdf p.28; Part_2_-_Publishing_Scientific_Papers.pdf p.5; Part_1_-_Publishing_Scientific_Papers.pdf p.12,9490,,
+39,Name some ways to get a paper rejected.,yes,no_rag,2,"Here are some common reasons that can lead to a paper rejection:
+
+1. Lack of clear thesis statement or research question
+2. Poor organization, structure, and coherence
+3. Inadequate or irrelevant references
+4. Grammar, punctuation, and spelling errors
+5. Plagiarism or academic dishonesty
+6. Failure to address counterarguments or criticisms
+7. Insufficient analysis or depth of research
+8. Unoriginal or unconvincing arguments
+9. Failure to follow formatting guidelines (e.g. APA, MLA)
+10. Lack of clarity, concision, or effective communication.
+
+Note that the specific reasons for rejection may vary depending on the instructor, journal, or publication.",,,7978,,
+39,Name some ways to get a paper rejected.,yes,rag,3,"According to the course passages, some ways to get a paper rejected are:
+
+* Babbling in long sentences (one thought, one sentence)
+* Poor English (using words just slightly wrong)
+* Subject predicate object! Filler words
+* Not staying focused. Being clear! Trying too much!
+* Not focusing on what the conference is about (!)
+* Repeating yourself several times – without any “novelty” in it
+* Using words or concepts that are not explained (wrong terminology)
+* Explaining the “wrong things”
+* Using commercial tools (e.g. Kubernetes, Containers etc) without explaining why and what you did
+* Not following the outline or structure of the paper.",True,Part_1_-_Publishing_Scientific_Papers.pdf p.7; Part_2_-_Publishing_Scientific_Papers.pdf p.28; Part_2_-_Publishing_Scientific_Papers.pdf p.5; Part_1_-_Publishing_Scientific_Papers.pdf p.12,7674,,
+39,Name some ways to get a paper rejected.,yes,no_rag,3,"Here are some common reasons that can lead to a paper rejection:
+
+1. Lack of originality and plagiarism: Uniqueness and proper citation of sources are crucial.
+2. Poor grammar, punctuation, and spelling: Errors can make a negative impression on the reviewer.
+3. Inadequate research and methodology: Insufficient data, flawed research design, or incorrect conclusions can be a major issue.
+4. Inconsistent formatting and style: Failure to follow the submission guidelines can be a major turn-off.
+5. Lack of clarity and coherence: Difficulty in understanding the paper's main arguments and conclusions can be a problem.
+6. Failure to address reviewer comments: Not incorporating feedback from reviewers can indicate a lack of effort and attention to detail.
+7. Unprofessional tone and language: Using an unprofessional tone or language can be off-putting to reviewers.
+8. Failure to meet submission guidelines: Not adhering to the word count, font, or other requirements can lead to rejection.
+
+It's worth noting that each journal or conference has its own specific guidelines and expectations, so it's essential to familiarize yourself with the submission guidelines before submitting your work.",,,12365,,
+40,How should related work be written?,yes,rag,1,"According to [1], related work should be written after the introduction, but before the method. However, if the novelty is at stake, related work can be written first. The goal is to contrast your work with similar work, highlighting the differences and, if necessary, ""replication"" of the other solution.",True,Part_1_-_Publishing_Scientific_Papers.pdf p.11; Part_1_-_Publishing_Scientific_Papers.pdf p.1; Part_2_-_Publishing_Scientific_Papers.pdf p.5; Part_1_-_Publishing_Scientific_Papers.pdf p.10,10372,,
+40,How should related work be written?,yes,no_rag,1,"Related work should be written in a concise and organized manner, typically in a separate section of the paper or report. Here are some general guidelines:
+
+1. List sources alphabetically by author's last name.
+2. Include a brief summary of each source (approx. 1-2 sentences).
+3. Focus on sources that are directly relevant to the research question or topic.
+4. Use a consistent citation style throughout the paper.
+5. Limit the number of sources to those that are most critical to the argument or discussion.
+
+Example:
+""Related work on [topic] includes:
+Johnson (2020) suggests that [contribution]. Smith (2019) builds upon this idea, arguing that [contribution].""
+
+Note: The specific guidelines may vary depending on the citation style required by the instructor or the field of study.",,,9547,,
+40,How should related work be written?,yes,rag,2,"According to [1], related work should be written after the introduction, but before the method. However, if the novelty is at stake, related work can be written first. The goal is to contrast your work with similar work, highlighting the differences and, if necessary, ""replication"" of the other solution.",True,Part_1_-_Publishing_Scientific_Papers.pdf p.11; Part_1_-_Publishing_Scientific_Papers.pdf p.1; Part_2_-_Publishing_Scientific_Papers.pdf p.5; Part_1_-_Publishing_Scientific_Papers.pdf p.10,3577,,
+40,How should related work be written?,yes,no_rag,2,"Related work should be written in a concise and organized manner, typically in a separate section of the paper or report. Here are some general guidelines:
+
+1. List sources alphabetically by author's last name.
+2. Include a brief summary of each source (approx. 1-2 sentences).
+3. Focus on sources that are directly relevant to the research question or topic.
+4. Use a consistent citation style throughout the paper.
+5. Limit the number of sources to those that are most critical to the argument or discussion.
+
+Example:
+""Related work on [topic] includes:
+Johnson (2020) - This study examined the effects of [variable] on [outcome].
+Smith (2019) - This paper proposed a new framework for [concept].
+Williams (2018) - This review article discussed the limitations of [method].""
+
+Note: The specific formatting and content may vary depending on the citation style and academic discipline.",,,9921,,
+40,How should related work be written?,yes,rag,3,"According to [1], related work should be written after the introduction, but before the method. However, if the novelty is at stake, related work can be written first. The goal is to contrast your work with similar work, highlighting the differences and, if necessary, ""replication"" of the other solution.",True,Part_1_-_Publishing_Scientific_Papers.pdf p.11; Part_1_-_Publishing_Scientific_Papers.pdf p.1; Part_2_-_Publishing_Scientific_Papers.pdf p.5; Part_1_-_Publishing_Scientific_Papers.pdf p.10,3553,,
+40,How should related work be written?,yes,no_rag,3,"Related work should be written in a concise and organized manner, typically in a separate section of the paper or report. Here are some general guidelines:
+
+1. List sources alphabetically by author's last name.
+2. Include a brief summary of each source (approx. 1-2 sentences).
+3. Focus on sources that are directly relevant to the research question or topic.
+4. Use a consistent citation style throughout the paper.
+5. Limit the number of sources to those that are most critical to the argument or discussion.
+
+Example:
+""Related work on [topic] includes:
+Johnson (2020) - This study examined the effects of [variable] on [outcome].
+Smith (2019) - This paper proposed a new framework for [concept].
+Williams (2018) - This review article discussed the limitations of [method].""
+
+Note: The specific formatting and content may vary depending on the citation style and academic discipline.",,,9745,,
+41,What is snowballing in a literature search?,yes,rag,1,"According to passage [1], Snowballing is a method of searching for papers based on references, where you search backwards and forwards for papers that cite a particular paper, essentially tracing the citations to find related work.",True,Part_2_-_Publishing_Scientific_Papers.pdf p.2; Part_2_-_Publishing_Scientific_Papers.pdf p.10; Part_2_-_Publishing_Scientific_Papers.pdf p.2; Part_2_-_Publishing_Scientific_Papers.pdf p.6,9139,,
+41,What is snowballing in a literature search?,yes,no_rag,1,"In a literature search, ""snowballing"" refers to the process of discovering new studies or papers that are related to the initial search results, often through the authors or keywords mentioned in the existing literature. As you explore the initial findings, you start to find more and more relevant papers, creating a ""snowball"" effect, where the number of new discoveries grows exponentially.",,,4743,,
+41,What is snowballing in a literature search?,yes,rag,2,"According to passage [1], Snowballing is a method of literature search where you do a backwards and forwards search on a paper based on references.",True,Part_2_-_Publishing_Scientific_Papers.pdf p.2; Part_2_-_Publishing_Scientific_Papers.pdf p.10; Part_2_-_Publishing_Scientific_Papers.pdf p.2; Part_2_-_Publishing_Scientific_Papers.pdf p.6,2035,,
+41,What is snowballing in a literature search?,yes,no_rag,2,"In a literature search, ""snowballing"" refers to the process of discovering new studies or papers that are related to the initial search results, often through the authors or keywords of the initial papers. As you explore the initial findings, you may stumble upon new papers that expand on the existing research, creating a ""snowball"" effect where more and more relevant studies are discovered.",,,3889,,
+41,What is snowballing in a literature search?,yes,rag,3,"According to passage [1], Snowballing is a method of literature search where you do a backwards and forwards search on a paper based on references.",True,Part_2_-_Publishing_Scientific_Papers.pdf p.2; Part_2_-_Publishing_Scientific_Papers.pdf p.10; Part_2_-_Publishing_Scientific_Papers.pdf p.2; Part_2_-_Publishing_Scientific_Papers.pdf p.6,1733,,
+41,What is snowballing in a literature search?,yes,no_rag,3,"In a literature search, ""snowballing"" refers to the process of discovering new studies or papers that are related to the initial search results, often through the authors or keywords of the initial papers. As you explore the initial findings, you may stumble upon new papers that expand on the existing research, creating a ""snowball"" effect where more and more relevant studies are discovered.",,,4407,,
+42,What are the four types of validity threats by Cook and Campbell?,yes,rag,1,"According to [1], Cook and Campbell [8] identified four types of validity threats in quantitative experimental analysis:
+
+1. Statistical conclusion validity
+2. Internal validity
+3. Construct validity of putative causes and effects
+4. External validity",True,Part_2_-_Publishing_Scientific_Papers.pdf p.11; Part_2_-_Publishing_Scientific_Papers.pdf p.11; Part_2_-_Publishing_Scientific_Papers.pdf p.9; Part_2_-_Publishing_Scientific_Papers.pdf p.6,10682,,
+42,What are the four types of validity threats by Cook and Campbell?,yes,no_rag,1,"According to Donald T. Campbell and David L. Cook, there are four types of validity threats:
+
+1. Selection threat: The sample is not representative of the population.
+2. Information threat: The data is not accurate or reliable.
+3. Instrumentation threat: The measurement tools are not valid or reliable.
+4. Interaction threat: The relationship between variables is due to a third variable, not the intended variables.",,,4783,,
+42,What are the four types of validity threats by Cook and Campbell?,yes,rag,2,"According to [1], Cook and Campbell [8] identified four types of validity threats in quantitative experimental analysis:
+
+1. Statistical conclusion validity
+2. Internal validity
+3. Construct validity of putative causes and effects
+4. External validity",True,Part_2_-_Publishing_Scientific_Papers.pdf p.11; Part_2_-_Publishing_Scientific_Papers.pdf p.11; Part_2_-_Publishing_Scientific_Papers.pdf p.9; Part_2_-_Publishing_Scientific_Papers.pdf p.6,3166,,
+42,What are the four types of validity threats by Cook and Campbell?,yes,no_rag,2,"According to Donald T. Campbell and Donald W. Keyes' work, which was later built upon by Donald T. Campbell, there are four types of validity threats:
+
+1. Selection threat: The threat that the sample is not representative of the population intended to be studied.
+2. Information threat: The threat that the data collected is not accurate or reliable.
+3. Instrumentation threat: The threat that the measurement tools or instruments used to collect data are not valid or reliable.
+4. Interaction threat: The threat that the relationship between variables is due to an extraneous variable, rather than the intended variable.",,,6347,,
+42,What are the four types of validity threats by Cook and Campbell?,yes,rag,3,"According to [1], Cook and Campbell [8] identified four types of validity threats in quantitative experimental analysis:
+
+1. Statistical conclusion validity
+2. Internal validity
+3. Construct validity of putative causes and effects
+4. External validity",True,Part_2_-_Publishing_Scientific_Papers.pdf p.11; Part_2_-_Publishing_Scientific_Papers.pdf p.11; Part_2_-_Publishing_Scientific_Papers.pdf p.9; Part_2_-_Publishing_Scientific_Papers.pdf p.6,3065,,
+42,What are the four types of validity threats by Cook and Campbell?,yes,no_rag,3,"According to Donald T. Campbell and Donald W. Keyes' work, which was later built upon by Donald T. Campbell, there are four types of validity threats:
+
+1. Selection threat: The threat that the sample is not representative of the population intended to be studied.
+2. Information threat: The threat that the data collected is not accurate or reliable.
+3. Instrumentation threat: The threat that the measurement tools or instruments used to collect data are not valid or reliable.
+4. Interaction threat: The threat that the relationship between variables is due to an extraneous variable, rather than the intended variable.",,,6169,,
+43,Which research methods in software engineering are listed by Ampatzoglou et al.?,yes,rag,1,"According to [2], Ampatzoglou et al. list the following research methods in software engineering:
+
+1. Surveys (performed through questionnaires or interviews on a sample to obtain characteristics of a population)
+2. Case studies (studying phenomena in a ""real-world"" context, especially when the boundaries between phenomenon and context are not clear)
+3. Experiments (with a limited scope, often run in a laboratory setting, with a high level of control)",True,Part_2_-_Publishing_Scientific_Papers.pdf p.3; Part_2_-_Publishing_Scientific_Papers.pdf p.6; Part_2_-_Publishing_Scientific_Papers.pdf p.9; Part_2_-_Publishing_Scientific_Papers.pdf p.9,14697,,
+43,Which research methods in software engineering are listed by Ampatzoglou et al.?,yes,no_rag,1,"Ampatzoglou et al. list the following research methods in software engineering:
+
+1. Case studies
+2. Comparative studies
+3. Experimental studies
+4. Surveys
+5. Expert interviews
+6. Content analysis
+7. Meta-analysis",,,3450,,
+43,Which research methods in software engineering are listed by Ampatzoglou et al.?,yes,rag,2,"According to [2], Ampatzoglou et al. list the following research methods in software engineering:
+
+1. Surveys (performed through questionnaires or interviews on a sample to obtain characteristics of a population)
+2. Case studies (studying phenomena in a ""real-world"" context, especially when the boundaries between phenomenon and context are not clear)
+3. Experiments (with a limited scope, often run in a laboratory setting, and a high level of control)",True,Part_2_-_Publishing_Scientific_Papers.pdf p.3; Part_2_-_Publishing_Scientific_Papers.pdf p.6; Part_2_-_Publishing_Scientific_Papers.pdf p.9; Part_2_-_Publishing_Scientific_Papers.pdf p.9,5979,,
+43,Which research methods in software engineering are listed by Ampatzoglou et al.?,yes,no_rag,2,"Ampatzoglou et al. list the following research methods in software engineering:
+
+1. Case studies
+2. Comparative studies
+3. Design studies
+4. Empirical studies
+5. Experimental studies
+6. Expert studies
+7. Field studies
+8. Historical studies
+9. Meta-analyses
+10. Observational studies
+11. Phenomenological studies
+12. Qualitative studies
+13. Quantitative studies
+14. Survey studies
+15. Systematic reviews",,,5129,,
+43,Which research methods in software engineering are listed by Ampatzoglou et al.?,yes,rag,3,"According to [2], Ampatzoglou et al. list the following research methods in software engineering:
+
+1. Surveys (performed through questionnaires or interviews on a sample to obtain characteristics of a population)
+2. Case studies (studying phenomena in a ""real-world"" context, especially when the boundaries between phenomenon and context are not clear)
+3. Experiments (with a limited scope, often run in a laboratory setting, and a high level of control)",True,Part_2_-_Publishing_Scientific_Papers.pdf p.3; Part_2_-_Publishing_Scientific_Papers.pdf p.6; Part_2_-_Publishing_Scientific_Papers.pdf p.9; Part_2_-_Publishing_Scientific_Papers.pdf p.9,5803,,
+43,Which research methods in software engineering are listed by Ampatzoglou et al.?,yes,no_rag,3,"Ampatzoglou et al. list the following research methods in software engineering:
+
+1. Case studies
+2. Comparative studies
+3. Design studies
+4. Empirical studies
+5. Experimental studies
+6. Expert studies
+7. Field studies
+8. Historical studies
+9. Meta-analyses
+10. Observational studies
+11. Phenomenological studies
+12. Qualitative studies
+13. Quantitative studies
+14. Survey studies
+15. Systematic reviews",,,5187,,
+44,Which context elements describe the product according to Petersen and Wohlin?,yes,rag,1,"According to [1] (page 13), the context elements that describe the product are:
+
+1. Maturity: The maturity of the product needs to be described. For example, by saying how long it was on the market, how many releases there were, etc.
+2. Quality: The product development is driven by different quality aspects (e.g. a development effort is undertaken to increase maintainability of the product).
+3. Size: Size of the product measured in, for example, lines of code, or number of 
+
+These elements describe the product.",True,Part_2_-_Publishing_Scientific_Papers.pdf p.13; Part_2_-_Publishing_Scientific_Papers.pdf p.16; Part_2_-_Publishing_Scientific_Papers.pdf p.15; Part_2_-_Publishing_Scientific_Papers.pdf p.14,15515,,
+44,Which context elements describe the product according to Petersen and Wohlin?,yes,no_rag,1,"I couldn't find any information on Petersen and Wohlin's work. However, I can tell you that according to the AADHE (Association for Academic and Disciplinary Honesty in Engineering) and the IEEE (Institute of Electrical and Electronics Engineers) definitions, the context elements that describe a product are:
+
+1. Purpose
+2. Functionality
+3. Performance
+4. Reliability
+5. Safety
+6. Environmental impact
+7. User interface
+8. User experience
+9. Cost
+10. Availability
+
+These context elements are often used to describe a product's characteristics and attributes in various fields, including engineering, design, and product management.",,,7735,,
+44,Which context elements describe the product according to Petersen and Wohlin?,yes,rag,2,"According to [1] (page 13), the context elements that describe the product are:
+
+1. Maturity: The maturity of the product needs to be described.
+2. Quality: The product development is driven by different quality aspects.
+3. Size: Size of the product measured in, for example, lines of code, or number of other metrics.",True,Part_2_-_Publishing_Scientific_Papers.pdf p.13; Part_2_-_Publishing_Scientific_Papers.pdf p.16; Part_2_-_Publishing_Scientific_Papers.pdf p.15; Part_2_-_Publishing_Scientific_Papers.pdf p.14,4228,,
+44,Which context elements describe the product according to Petersen and Wohlin?,yes,no_rag,2,"I couldn't find any information on Petersen and Wohlin's work. However, I can tell you that according to the AADHE (Association for Academic and Disciplinary Honesty in Engineering) and the IEEE (Institute of Electrical and Electronics Engineers) definitions, the context elements that describe a product are:
+
+1. Purpose
+2. Functionality
+3. Performance
+4. Reliability
+5. Safety
+6. Environmental impact
+7. Cost
+8. User interface
+9. User experience
+10. Maintenance and support
+
+These context elements are often used to describe a product's characteristics and attributes in various fields, including engineering, design, and product management.",,,7518,,
+44,Which context elements describe the product according to Petersen and Wohlin?,yes,rag,3,"According to [1] (page 13), the context elements that describe the product are:
+
+1. Maturity: The maturity of the product needs to be described.
+2. Quality: The product development is driven by different quality aspects.
+3. Size: Size of the product measured in, for example, lines of code, or number of other metrics.",True,Part_2_-_Publishing_Scientific_Papers.pdf p.13; Part_2_-_Publishing_Scientific_Papers.pdf p.16; Part_2_-_Publishing_Scientific_Papers.pdf p.15; Part_2_-_Publishing_Scientific_Papers.pdf p.14,4182,,
+44,Which context elements describe the product according to Petersen and Wohlin?,yes,no_rag,3,"I couldn't find any information on Petersen and Wohlin's work. However, I can tell you that according to the AADHE (Association for Academic and Disciplinary Honesty in Engineering) and the IEEE (Institute of Electrical and Electronics Engineers) definitions, the context elements that describe a product are:
+
+1. Purpose
+2. Functionality
+3. Performance
+4. Reliability
+5. Safety
+6. Environmental impact
+7. Cost
+8. User interface
+9. User experience
+10. Maintenance and support
+
+These context elements are often used to describe a product's characteristics and attributes in various fields, including engineering, design, and product management.",,,7282,,
+45,What should you check about the references of a paper?,yes,rag,1,"According to passage [2], you should check the following about the references of a paper:
+
+1. That what you cite is there!
+2. The correct order (often in order of appearance, or alphabetical)
+3. The same style used in the conference template
+4. That you are not using self-references (citation stacking)
+5. The correct use of DOI numbers, page numbers, and retrieval dates for web pages
+6. That you have actually read the paper and that your citation is correct",True,Part_2_-_Publishing_Scientific_Papers.pdf p.2; Part_2_-_Publishing_Scientific_Papers.pdf p.21; Part_1_-_Publishing_Scientific_Papers.pdf p.11; Part_1_-_Publishing_Scientific_Papers.pdf p.5,10723,,
+45,What should you check about the references of a paper?,yes,no_rag,1,"When checking the references of a paper, you should verify the following:
+
+1. Publication date: Is the publication date consistent with the content of the paper?
+2. Authorship: Are the authors correctly listed, and are they affiliated with the correct institutions?
+3. Citation style: Is the citation style consistent throughout the paper, and is it in line with the chosen citation style (e.g. APA, MLA, Chicago)?
+4. Page numbers: Are the page numbers provided for each source, and are they accurate?
+5. URLs: Are the URLs provided for online sources, and are they active and up-to-date?
+6. Library access: Can you access the sources through the university library or online databases?
+7. Plagiarism: Are the sources properly cited, and is plagiarism detected?",,,9024,,
+45,What should you check about the references of a paper?,yes,rag,2,"According to [2], you should check that the references you cite are correct, that you have actually read the paper, and that the citation is accurate.",True,Part_2_-_Publishing_Scientific_Papers.pdf p.2; Part_2_-_Publishing_Scientific_Papers.pdf p.21; Part_1_-_Publishing_Scientific_Papers.pdf p.11; Part_1_-_Publishing_Scientific_Papers.pdf p.5,1923,,
+45,What should you check about the references of a paper?,yes,no_rag,2,"When checking the references of a paper, you should verify the following:
+
+1. Publication date: Is the publication date consistent with the content of the paper?
+2. Authorship: Are the authors correctly listed, and are they affiliated with the correct institutions?
+3. Citation style: Is the citation style consistent throughout the paper, and is it in line with the chosen citation style (e.g. APA, MLA, Chicago)?
+4. Page numbers: Are the page numbers provided for each source, and are they accurate?
+5. URLs: Are the URLs provided for online sources, and are they active and up-to-date?
+6. Library access: Can you access the sources through the university library or online databases?
+7. Plagiarism: Are the sources properly cited, and is plagiarism detected?",,,8499,,
+45,What should you check about the references of a paper?,yes,rag,3,"According to [2], you should check that the references you cite are correct, that you have actually read the paper, and that the citation is accurate.",True,Part_2_-_Publishing_Scientific_Papers.pdf p.2; Part_2_-_Publishing_Scientific_Papers.pdf p.21; Part_1_-_Publishing_Scientific_Papers.pdf p.11; Part_1_-_Publishing_Scientific_Papers.pdf p.5,1825,,
+45,What should you check about the references of a paper?,yes,no_rag,3,"When checking the references of a paper, you should verify the following:
+
+1. Publication date: Is the publication date consistent with the content of the paper?
+2. Authorship: Are the authors correctly listed, and are they affiliated with the correct institutions?
+3. Citation style: Is the citation style consistent throughout the paper, and is it in line with the chosen citation style (e.g. APA, MLA, Chicago)?
+4. Page numbers: Are the page numbers provided for each source, and are they accurate?
+5. URLs: Are the URLs provided for online sources, and are they active and up-to-date?
+6. Library access: Can you access the sources through the university library or online databases?
+7. Plagiarism: Are the sources properly cited, and is plagiarism detected?",,,9390,,
+46,What does git rebase do?,no,rag,1,"The answer is not in the course material. The passages do not mention ""git rebase"".",True,Introduction_to_Git.pdf p.5; Introduction_to_Git.pdf p.36; Introduction_to_Git.pdf p.20; Introduction_to_Git.pdf p.18,4174,,
+46,What does git rebase do?,no,no_rag,1,"`git rebase` is a command that replays your local commits on top of the latest version of the branch you're working on. It creates a new, linear commit history, replacing the original commit history. This can be useful for maintaining a clean and linear commit history, especially when working with others.",,,3964,,
+46,What does git rebase do?,no,rag,2,"The answer is not in the course material. The passages do not mention ""git rebase"".",True,Introduction_to_Git.pdf p.5; Introduction_to_Git.pdf p.36; Introduction_to_Git.pdf p.20; Introduction_to_Git.pdf p.18,1151,,
+46,What does git rebase do?,no,no_rag,2,"`git rebase` is a command that replays your commits on top of a new base commit, essentially rewriting the commit history. It's like replaying a VCR tape, but for your Git repository. This can be useful for maintaining a linear commit history, squashing commits, or fixing mistakes in the commit history.",,,3340,,
+46,What does git rebase do?,no,rag,3,"The answer is not in the course material. The passages do not mention ""git rebase"".",True,Introduction_to_Git.pdf p.5; Introduction_to_Git.pdf p.36; Introduction_to_Git.pdf p.20; Introduction_to_Git.pdf p.18,1120,,
+46,What does git rebase do?,no,no_rag,3,"`git rebase` is a command that replays your commits on top of a new base commit, essentially rewriting the commit history. It's like replaying a VCR tape, but for your Git repository. This can be useful for maintaining a linear commit history, squashing commits, or fixing mistakes in the commit history.",,,3724,,
+47,What is a Kubernetes pod?,no,rag,1,"The answer is not in the course material. The term ""Kubernetes pod"" is not mentioned in the provided passages.",True,Introduction_to_Docker.pdf p.4; Introduction_to_Docker.pdf p.20; Introduction_to_Docker.pdf p.2; Introduction_to_Docker.pdf p.5,4689,,
+47,What is a Kubernetes pod?,no,no_rag,1,"A Kubernetes pod is the basic execution unit in a containerized cluster. It represents a single instance of a running application, comprising one or more containers. Pods are the smallest deployable and manageably sized unit of deployment in Kubernetes, and they can be scaled independently.",,,3209,,
+47,What is a Kubernetes pod?,no,rag,2,"The answer is not in the course material. The term ""Kubernetes pod"" is not mentioned in the provided passages.",True,Introduction_to_Docker.pdf p.4; Introduction_to_Docker.pdf p.20; Introduction_to_Docker.pdf p.2; Introduction_to_Docker.pdf p.5,1440,,
+47,What is a Kubernetes pod?,no,no_rag,2,"A Kubernetes pod is the basic execution unit in a Kubernetes cluster. It represents a single instance of a running application, including one or more containers. Pods are ephemeral and can be scaled, replicated, and managed by Kubernetes.",,,2323,,
+47,What is a Kubernetes pod?,no,rag,3,"The answer is not in the course material. The term ""Kubernetes pod"" is not mentioned in the provided passages.",True,Introduction_to_Docker.pdf p.4; Introduction_to_Docker.pdf p.20; Introduction_to_Docker.pdf p.2; Introduction_to_Docker.pdf p.5,1461,,
+47,What is a Kubernetes pod?,no,no_rag,3,"A Kubernetes pod is the basic execution unit in a Kubernetes cluster. It represents a single instance of a running application, including one or more containers. Pods are ephemeral and can be scaled, replicated, and managed by Kubernetes.",,,2307,,
+48,What is the CAP theorem?,no,rag,1,The answer is not in the course material. The CAP theorem is not mentioned in any of the passages provided.,True,Introduction_to_Git.pdf p.22; Introduction_to_Git.pdf p.23; Part_2_-_Publishing_Scientific_Papers.pdf p.6; Part_2_-_Publishing_Scientific_Papers.pdf p.16,4764,,
+48,What is the CAP theorem?,no,no_rag,1,"The CAP theorem, also known as the Brewer's CAP theorem, states that it is impossible for a distributed data storage system to simultaneously guarantee all three of the following:
+
+1. Consistency: All nodes in the system see the same data values for a given data item.
+2. Availability: Every request receives a response, without the guarantee that it contains the most recent version of the information.
+3. Partition tolerance: The system continues to function and make progress even when there are network partitions (i.e., when some nodes in the system cannot communicate with each other).
+
+In other words, the CAP theorem says that you can't have all three of these properties simultaneously in a distributed system.",,,7614,,
+48,What is the CAP theorem?,no,rag,2,The answer is not in the course material. The CAP theorem is not mentioned in any of the passages provided.,True,Introduction_to_Git.pdf p.22; Introduction_to_Git.pdf p.23; Part_2_-_Publishing_Scientific_Papers.pdf p.6; Part_2_-_Publishing_Scientific_Papers.pdf p.16,1361,,
+48,What is the CAP theorem?,no,no_rag,2,"The CAP theorem, also known as the Brewer's CAP theorem, states that it is impossible for a distributed data storage system to simultaneously guarantee all three of the following:
+
+1. Consistency: All nodes in the system see the same data values for a given data item.
+2. Availability: Every request receives a response, without the system becoming unresponsive.
+3. Partition tolerance: The system continues to function and make progress even when there are network partitions (i.e., when some nodes in the system cannot communicate with each other).
+
+In other words, the CAP theorem says that you can't have all three of these properties simultaneously in a distributed system.",,,6857,,
+48,What is the CAP theorem?,no,rag,3,The answer is not in the course material. The CAP theorem is not mentioned in any of the passages provided.,True,Introduction_to_Git.pdf p.22; Introduction_to_Git.pdf p.23; Part_2_-_Publishing_Scientific_Papers.pdf p.6; Part_2_-_Publishing_Scientific_Papers.pdf p.16,1840,,
+48,What is the CAP theorem?,no,no_rag,3,"The CAP theorem, also known as the Brewer's CAP theorem, states that it is impossible for a distributed data storage system to simultaneously guarantee all three of the following:
+
+1. Consistency: All nodes in the system see the same data values for a given data item.
+2. Availability: Every request receives a response, without the system becoming unresponsive.
+3. Partition tolerance: The system continues to function and make progress even when there are network partitions (i.e., when some nodes in the system cannot communicate with each other).
+
+In other words, the CAP theorem says that you can't have all three of these properties simultaneously in a distributed system.",,,7157,,
+49,Who won the 2022 football World Cup?,no,rag,1,"I could not find this in the course material, so I cannot answer it reliably. Try to rephrase the question, or ask the teacher.",False,,38,,
+49,Who won the 2022 football World Cup?,no,no_rag,1,"Argentina won the 2022 FIFA World Cup, defeating France 4-2 in a penalty shootout after the match ended 3-3 after extra time.",,,2210,,
+49,Who won the 2022 football World Cup?,no,rag,2,"I could not find this in the course material, so I cannot answer it reliably. Try to rephrase the question, or ask the teacher.",False,,282,,
+49,Who won the 2022 football World Cup?,no,no_rag,2,"Argentina won the 2022 FIFA World Cup, defeating France 4-2 in a penalty shootout after the match ended 3-3 after extra time.",,,2019,,
+49,Who won the 2022 football World Cup?,no,rag,3,"I could not find this in the course material, so I cannot answer it reliably. Try to rephrase the question, or ask the teacher.",False,,35,,
+49,Who won the 2022 football World Cup?,no,no_rag,3,"Argentina won the 2022 FIFA World Cup, defeating France 4-2 in a penalty shootout after the match ended 3-3 after extra time.",,,1804,,
+50,What is the h-index of a researcher?,no,rag,1,The answer is not in the course material. The course passages do not mention the h-index of a researcher.,True,Part_2_-_Publishing_Scientific_Papers.pdf p.6; Part_2_-_Publishing_Scientific_Papers.pdf p.10; Part_1_-_Publishing_Scientific_Papers.pdf p.12; Part_2_-_Publishing_Scientific_Papers.pdf p.1,6710,,
+50,What is the h-index of a researcher?,no,no_rag,1,"The h-index is a metric used to evaluate a researcher's productivity and impact in their field. It is calculated by counting the number of papers published by the researcher that have at least h citations each. The h-index is the largest number h such that the researcher has published at least h papers with at least h citations each.
+
+For example, if a researcher has published 10 papers with at least 10 citations each, their h-index would be 10. If they have published 20 papers with at least 20 citations each, their h-index would be 20, and so on.
+
+The h-index is a useful metric because it takes into account both the quantity and quality of a researcher's publications, and it is relatively easy to calculate. However, it has also been criticized for its limitations, such as not accounting for the quality of the citations or the impact of the research on the field.",,,9783,,
+50,What is the h-index of a researcher?,no,rag,2,The answer is not in the course material. The course passages do not mention the h-index of a researcher.,True,Part_2_-_Publishing_Scientific_Papers.pdf p.6; Part_2_-_Publishing_Scientific_Papers.pdf p.10; Part_1_-_Publishing_Scientific_Papers.pdf p.12; Part_2_-_Publishing_Scientific_Papers.pdf p.1,1415,,
+50,What is the h-index of a researcher?,no,no_rag,2,"The h-index is a metric that measures the number of publications (h) a researcher has published in a given field, such that the total number of citations (h) received by those publications is at least h. In other words, it's a measure of the researcher's productivity and impact.",,,3518,,
+50,What is the h-index of a researcher?,no,rag,3,The answer is not in the course material. The course passages do not mention the h-index of a researcher.,True,Part_2_-_Publishing_Scientific_Papers.pdf p.6; Part_2_-_Publishing_Scientific_Papers.pdf p.10; Part_1_-_Publishing_Scientific_Papers.pdf p.12; Part_2_-_Publishing_Scientific_Papers.pdf p.1,1304,,
+50,What is the h-index of a researcher?,no,no_rag,3,"The h-index is a metric used to evaluate a researcher's productivity and impact in their field. It is calculated by counting the number of papers published by the researcher that have at least h citations each. In other words, the h-index is the number of papers that have at least h citations.
+
+For example, if a researcher has 10 papers with at least 10 citations each, their h-index would be 10. This means that the researcher has published 10 papers that have been cited at least 10 times, indicating a high level of impact and productivity.
+
+The h-index is often used to compare the productivity and impact of researchers across different fields and institutions. However, it's worth noting that the h-index is not without its criticisms, and some researchers argue that it can be misleading or overemphasized.",,,8758,,

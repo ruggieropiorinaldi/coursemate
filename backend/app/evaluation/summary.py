@@ -40,9 +40,13 @@ def main(path: str):
     labeled = [r for r in rag if r["label"]]
     for lab in ("correct", "partly", "wrong"):
         print(f"  {lab:8s}: {fmt(sum(r['label'] == lab for r in labeled), len(labeled))}")
+    inside = [r for r in labeled if r["in_material"] == "yes"]
+    print(f"  in material, correct: {fmt(sum(r['label'] == 'correct' for r in inside), len(inside))}")
     outside = [r for r in rag if r["in_material"] == "no"]
-    refused = sum(r["answered_from_material"] == "False" for r in outside)
-    print(f"  refused when not in material: {fmt(refused, len(outside))}")
+    refused = sum(r["label"] == "correct" for r in outside)
+    by_threshold = sum(r["answered_from_material"] == "False" for r in outside)
+    print(f"  not in material, refused: {fmt(refused, len(outside))}"
+          f" (by the threshold: {by_threshold}, by the LLM: {refused - by_threshold})")
 
     print("\nRQ2 - Source adherence (answers supported by the sources)")
     for name, group in (("rag", rag), ("no_rag", no_rag)):

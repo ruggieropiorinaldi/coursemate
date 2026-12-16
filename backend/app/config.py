@@ -17,7 +17,7 @@ class Settings(BaseSettings):
     llm_provider: str = "ollama"            # ollama | openai
     embedding_provider: str = "ollama"      # ollama | openai
     vector_store: str = "chroma"            # chroma | memory
-    chunking_strategy: str = "recursive"    # recursive | fixed
+    chunking_strategy: str = "recursive"    # recursive | fixed | page
 
     # Ollama
     ollama_url: str = "http://ollama:11434"

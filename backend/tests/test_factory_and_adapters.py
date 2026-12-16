@@ -4,7 +4,7 @@ import httpx
 import pytest
 
 from app.config import Settings
-from app.infrastructure.chunking.strategies import FixedSizeChunking, RecursiveChunking
+from app.infrastructure.chunking.strategies import FixedSizeChunking, PageChunking, RecursiveChunking
 from app.infrastructure.factory import ProviderFactory
 from app.infrastructure.llm.ollama import OllamaEmbeddings, OllamaLLM
 from app.infrastructure.llm.openai import OpenAILLM
@@ -26,6 +26,7 @@ def test_factory_switches_to_openai_with_one_setting():
 def test_factory_chunking_and_store():
     assert isinstance(ProviderFactory(Settings(chunking_strategy="fixed")).create_chunking(), FixedSizeChunking)
     assert isinstance(ProviderFactory(Settings()).create_chunking(), RecursiveChunking)
+    assert isinstance(ProviderFactory(Settings(chunking_strategy="page")).create_chunking(), PageChunking)
     assert isinstance(ProviderFactory(Settings(vector_store="memory")).create_vector_store(), InMemoryVectorStore)
 
 

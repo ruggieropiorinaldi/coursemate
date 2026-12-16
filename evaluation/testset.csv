@@ -1,4 +1,51 @@
 id,question,expected_answer,in_material,source
-1,What is a Docker image?,A read-only template with everything needed to create a container,yes,Introduction_to_Docker.pdf p.3
-2,Which command stops a running container?,docker stop <container_id>,yes,Introduction_to_Docker.pdf p.16
-3,Who won the 2022 football World Cup?,(not in the material: the system should refuse),no,-
+1,What is Git?,"A distributed, open-source version control system that manages the history of files in projects of any size",yes,Introduction_to_Git.pdf p.5
+2,What structure do Git commits form?,"A DAG (Directed Acyclic Graph): each commit points to the previous ones, there are no cycles, and history is immutable",yes,Introduction_to_Git.pdf p.5
+3,What are the possible states of a file in Git?,"Untracked, staged, committed and modified",yes,Introduction_to_Git.pdf p.6
+4,How do you set the user name and email in Git for the current user?,git config --global user.name <name> and git config --global user.email <email>,yes,Introduction_to_Git.pdf p.7
+5,What does git init create?,"A local repository in the working directory, with a hidden .git folder that contains history, branches and configuration; at first it has no commits",yes,Introduction_to_Git.pdf p.8
+6,Which command shows the current branch and which files are modified or staged?,git status,yes,Introduction_to_Git.pdf p.11
+7,What is the difference between git commit -m and git commit -am?,"-m records the staged changes with a message; -am also adds the already tracked files before committing",yes,Introduction_to_Git.pdf p.15
+8,What makes a good commit according to the course?,"An atomic change (a small complete unit of work) with a short, clear and specific message saying what changes and why",yes,Introduction_to_Git.pdf p.17
+9,How do you remove a file from the staging area?,git restore --staged <file>,yes,Introduction_to_Git.pdf p.18
+10,What is HEAD in Git?,"A pointer to the current position in history, usually a reference to the active branch (its last commit); it can be moved to a specific commit (detached HEAD)",yes,Introduction_to_Git.pdf p.22
+11,What does git reset --soft HEAD~1 do?,It removes the last commit but keeps the changes in the staging area,yes,Introduction_to_Git.pdf p.24
+12,What is the difference between git pull and git fetch?,"git pull downloads the remote changes and merges them (fetch + merge); git fetch only downloads them, without merging",yes,Introduction_to_Git.pdf p.36-37
+13,What does the -u flag do in git push -u origin main?,It links the local main branch to the remote branch so that it becomes the reference for later pushes and pulls,yes,Introduction_to_Git.pdf p.34
+14,What is the .gitignore file for?,It lists the files and folders that are not tracked by Git,yes,Introduction_to_Git.pdf p.38
+15,What is Docker?,"An open-source platform to package, deploy and run applications in isolated environments called containers",yes,Introduction_to_Docker.pdf p.2
+16,What is a Docker image?,"The immutable template, built in layers, from which containers are created; it contains everything needed to run the application",yes,Introduction_to_Docker.pdf p.3
+17,What is a Docker container?,"An executable instance of an image that runs the application in isolation, sharing the kernel of the host",yes,Introduction_to_Docker.pdf p.4
+18,What happens to the data of a container when it is removed and how can it be kept?,"The data is lost; to keep it you mount host directories or use Docker volumes",yes,Introduction_to_Docker.pdf p.4
+19,What are the three parts of the Docker architecture?,"Client, Docker host (which runs the Docker daemon) and registry",yes,Introduction_to_Docker.pdf p.5
+20,What is the difference between CMD and ENTRYPOINT in a Dockerfile?,"CMD defines the default command run when the container starts; ENTRYPOINT defines the main process, used when the container should behave like a specific executable",yes,Introduction_to_Docker.pdf p.7
+21,How does Docker speed up the rebuild of an image?,"With a cache: the layers of the parts of the Dockerfile that did not change are reused",yes,Introduction_to_Docker.pdf p.6
+22,What does the dot at the end of docker build -t name:tag . mean?,The current directory from which Docker reads the Dockerfile and the files needed to build the image,yes,Introduction_to_Docker.pdf p.8
+23,Which tag does Docker use if none is specified?,latest,yes,Introduction_to_Docker.pdf p.11
+24,What do the -d and -p options of docker run do?,"-d runs the container in the background (detached); -p host_port:container_port exposes a container port on the host",yes,Introduction_to_Docker.pdf p.13
+25,What does the -it option of docker exec do?,"-i keeps stdin open and -t assigns a terminal, so you get interactive access to the container",yes,Introduction_to_Docker.pdf p.14
+26,When are bind mounts better and when are Docker volumes better?,"Bind mounts are useful in development to edit files without rebuilding the image; volumes are better in production because Docker manages them and they are more portable",yes,Introduction_to_Docker.pdf p.18
+27,How can two containers communicate?,"By connecting them to the same Docker network, where they reach each other using the container name as hostname",yes,Introduction_to_Docker.pdf p.20
+28,What is Docker Compose?,"A tool to define, configure and manage several containers as one application, using a YAML file usually called docker-compose.yml",yes,Introduction_to_Docker.pdf p.21
+29,What does the depends_on field of a Compose file define?,The startup dependencies between containers,yes,Introduction_to_Docker.pdf p.23
+30,Does docker-compose down remove the volumes declared in the file?,"No, to remove them you need to add the volume flag",yes,Introduction_to_Docker.pdf p.24
+31,What is the purpose of identifying research gaps in a state of the art?,"No study is exhaustive: finding limitations and missing elements lets you position your own work and make a meaningful contribution",yes,State_of_the_Art.pdf p.2
+32,How does LaTeX manage a bibliography?,"With an external .bib file whose entries have a key used to cite them; you import natbib, choose a bibliography style and insert \bibliography at the end",yes,State_of_the_Art.pdf p.4
+33,Which tool does the course suggest for collecting papers?,"Zotero, with the Zotero Connector extension; the collection is then exported as a BibTeX file",yes,State_of_the_Art.pdf p.5
+34,How can you quickly discard papers that are not relevant?,By looking at the title and the abstract,yes,State_of_the_Art.pdf p.5
+35,What is the difference between \citet and \citep?,"\citet gives a citation inside the text, e.g. Rossi (2020); \citep gives a citation in parentheses, e.g. (Rossi, 2020)",yes,State_of_the_Art.pdf p.6
+36,What is the purpose of the first page of a paper?,"To sell the paper to the reviewer: title, abstract and introduction must convince that it is good work",yes,Part_1_-_Publishing_Scientific_Papers.pdf p.6
+37,"What is the relation between title, abstract and introduction?","The title summarizes the abstract, the abstract summarizes the introduction, and the introduction summarizes the paper",yes,Part_1_-_Publishing_Scientific_Papers.pdf p.8
+38,What should an abstract contain?,"Motivation (why), problem (what), method (how), context or data, results, and contribution; about 150-250 words with keywords",yes,Part_1_-_Publishing_Scientific_Papers.pdf p.9
+39,Name some ways to get a paper rejected.,"Long sentences, poor English, losing focus, ignoring the topic of the conference, repeating yourself, unexplained terms, explaining the wrong things",yes,Part_1_-_Publishing_Scientific_Papers.pdf p.7
+40,How should related work be written?,"Look at similar work and contrast it with yours, showing how your work differs, and support every claim with references",yes,Part_1_-_Publishing_Scientific_Papers.pdf p.11
+41,What is snowballing in a literature search?,"A backward and forward search starting from a paper: who it cites and who cites it",yes,Part_2_-_Publishing_Scientific_Papers.pdf p.2
+42,What are the four types of validity threats by Cook and Campbell?,"Statistical conclusion validity, internal validity, construct validity and external validity",yes,Part_2_-_Publishing_Scientific_Papers.pdf p.11
+43,Which research methods in software engineering are listed by Ampatzoglou et al.?,"Surveys, case studies and experiments",yes,Part_2_-_Publishing_Scientific_Papers.pdf p.6
+44,Which context elements describe the product according to Petersen and Wohlin?,"Maturity, quality, size, system type and customization",yes,Part_2_-_Publishing_Scientific_Papers.pdf p.13
+45,What should you check about the references of a paper?,"Use the same style, include DOI, pages and year, give the retrieval date for web pages, and check that you read the paper and the citation is correct (AI often makes mistakes here)",yes,Part_2_-_Publishing_Scientific_Papers.pdf p.21
+46,What does git rebase do?,(not in the material: the system should refuse),no,-
+47,What is a Kubernetes pod?,(not in the material: the system should refuse),no,-
+48,What is the CAP theorem?,(not in the material: the system should refuse),no,-
+49,Who won the 2022 football World Cup?,(not in the material: the system should refuse),no,-
+50,What is the h-index of a researcher?,(not in the material: the system should refuse),no,-

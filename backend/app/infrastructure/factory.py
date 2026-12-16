@@ -55,10 +55,13 @@ class ProviderFactory:
 
     def create_chunking(self) -> ChunkingStrategy:
         name = self.s.chunking_strategy.lower()
-        from app.infrastructure.chunking.strategies import FixedSizeChunking, RecursiveChunking
+        from app.infrastructure.chunking.strategies import (FixedSizeChunking, PageChunking,
+                                                          RecursiveChunking)
 
         if name == "recursive":
             return RecursiveChunking(self.s.chunk_size, self.s.chunk_overlap)
         if name == "fixed":
             return FixedSizeChunking(self.s.chunk_size, self.s.chunk_overlap)
+        if name == "page":
+            return PageChunking()
         raise ValueError(f"Unknown CHUNKING_STRATEGY: {self.s.chunking_strategy}")

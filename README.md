@@ -58,7 +58,7 @@ backend/app/
 ├── infrastructure/   adapters
 │   ├── llm/          OllamaLLM, OllamaEmbeddings, OpenAILLM, OpenAIEmbeddings -> Adapter
 │   ├── vectorstore/  ChromaVectorStore, InMemoryVectorStore                   -> Adapter
-│   ├── chunking/     RecursiveChunking, FixedSizeChunking                     -> Strategy
+│   ├── chunking/     RecursiveChunking, FixedSizeChunking, PageChunking       -> Strategy
 │   ├── pdf/          PyMuPDFLoader
 │   ├── db/           SQLAlchemy models and Sql*Repository                     -> Repository
 │   ├── observers.py  DatabaseStatusObserver, LoggingStatusObserver            -> Observer
@@ -76,7 +76,7 @@ Everything is chosen in `.env`, read by `ProviderFactory`:
 |---|---|
 | Local LLM -> OpenAI | `LLM_PROVIDER=openai` and `OPENAI_API_KEY=...` |
 | Embeddings -> OpenAI | `EMBEDDING_PROVIDER=openai` (index the documents again) |
-| Chunking strategy | `CHUNKING_STRATEGY=fixed` (index the documents again) |
+| Chunking strategy | `CHUNKING_STRATEGY=fixed` or `page` (index the documents again) |
 | Another Ollama model | `OLLAMA_LLM_MODEL=...` then `docker compose exec ollama ollama pull ...` |
 
 To add a provider that does not exist yet, write a new adapter class that implements the

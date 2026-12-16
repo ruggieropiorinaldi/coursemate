@@ -4,6 +4,5 @@ __pycache__/
 .pytest_cache/
 node_modules/
 frontend/dist/
-evaluation/results/*.csv
 !evaluation/results/.gitkeep
 .venv/
